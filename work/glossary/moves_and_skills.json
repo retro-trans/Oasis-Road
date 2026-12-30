@@ -1,0 +1,762 @@
+[
+ {
+  "id": "E0705C",
+  "jp": "ヒール",
+  "en": "Heal"
+ },
+ {
+  "id": "E07070",
+  "jp": "カウンター",
+  "en": "Counter"
+ },
+ {
+  "id": "E07084",
+  "jp": "シールド",
+  "en": "Shield"
+ },
+ {
+  "id": "E07098",
+  "jp": "応援",
+  "en": "Cheer"
+ },
+ {
+  "id": "E070AC",
+  "jp": "透化",
+  "en": "Vanish"
+ },
+ {
+  "id": "E070C0",
+  "jp": "ソニック",
+  "en": "Sonic"
+ },
+ {
+  "id": "E070D4",
+  "jp": "ファイアボール",
+  "en": "Fireball"
+ },
+ {
+  "id": "E070E8",
+  "jp": "ライトニング",
+  "en": "Lightning"
+ },
+ {
+  "id": "E070FC",
+  "jp": "アイスブレス",
+  "en": "Ice Breath"
+ },
+ {
+  "id": "E07110",
+  "jp": "パワーボルト",
+  "en": "Power Bolt"
+ },
+ {
+  "id": "E07124",
+  "jp": "クラスダウン",
+  "en": "Class Down"
+ },
+ {
+  "id": "E07138",
+  "jp": "ため",
+  "en": "Charge"
+ },
+ {
+  "id": "E0714C",
+  "jp": "コピー",
+  "en": "Copy"
+ },
+ {
+  "id": "E07160",
+  "jp": "クラスアップ",
+  "en": "Class Up"
+ },
+ {
+  "id": "E07174",
+  "jp": "転化",
+  "en": "Convert"
+ },
+ {
+  "id": "E07188",
+  "jp": "雨乞い",
+  "en": "Rain Prayer"
+ },
+ {
+  "id": "E0719C",
+  "jp": "風",
+  "en": "Wind"
+ },
+ {
+  "id": "E071B0",
+  "jp": "闇囲い",
+  "en": "Dark Shroud"
+ },
+ {
+  "id": "E071C4",
+  "jp": "雪",
+  "en": "Snow"
+ },
+ {
+  "id": "E071D8",
+  "jp": "嵐",
+  "en": "Storm"
+ },
+ {
+  "id": "E071EC",
+  "jp": "クリティカル",
+  "en": "Critical"
+ },
+ {
+  "id": "E07200",
+  "jp": "捕らえる",
+  "en": "Capture"
+ },
+ {
+  "id": "E07214",
+  "jp": "ニュートラライズ",
+  "en": "Neutralize"
+ },
+ {
+  "id": "E07228",
+  "jp": "ドレイン",
+  "en": "Drain"
+ },
+ {
+  "id": "E0723C",
+  "jp": "ロック",
+  "en": "Lock"
+ },
+ {
+  "id": "E07250",
+  "jp": "次元震動",
+  "en": "Dimension Quake"
+ },
+ {
+  "id": "E07264",
+  "jp": "ボールプラズマ",
+  "en": "Ball Plasma"
+ },
+ {
+  "id": "E07278",
+  "jp": "エナジーボルト",
+  "en": "Energy Bolt"
+ },
+ {
+  "id": "E0728C",
+  "jp": "チルブランチ",
+  "en": "Chill Branch"
+ },
+ {
+  "id": "E072A0",
+  "jp": "アオイヒカリ",
+  "en": "Blue Light"
+ },
+ {
+  "id": "E072B4",
+  "jp": "大つむじ風",
+  "en": "Great Whirlwind"
+ },
+ {
+  "id": "E072C8",
+  "jp": "アラシ火",
+  "en": "Storm Fire"
+ },
+ {
+  "id": "E072DC",
+  "jp": "星屑流し",
+  "en": "Stardust Stream"
+ },
+ {
+  "id": "E072F0",
+  "jp": "鳥よせ",
+  "en": "Bird Call"
+ },
+ {
+  "id": "E07304",
+  "jp": "ヴァルキリー・Ｗ",
+  "en": "Valkyrie Wing"
+ },
+ {
+  "id": "E07318",
+  "jp": "召喚",
+  "en": "Summon"
+ },
+ {
+  "id": "E0732C",
+  "jp": "供犠",
+  "en": "Sacrifice"
+ },
+ {
+  "id": "E07340",
+  "jp": "黒超必殺技",
+  "en": "Ultra Dark Finish"
+ },
+ {
+  "id": "E07354",
+  "jp": "雨隠れ",
+  "en": "Rain Hiding"
+ },
+ {
+  "id": "E07368",
+  "jp": "風ぬい",
+  "en": "Wind Sewing"
+ },
+ {
+  "id": "E0737C",
+  "jp": "闇まとい",
+  "en": "Cloak of Dark"
+ },
+ {
+  "id": "E07390",
+  "jp": "雪隠れ",
+  "en": "Snow Hiding"
+ },
+ {
+  "id": "E073A4",
+  "jp": "森の妖精とダンス",
+  "en": "Fairy Dance"
+ },
+ {
+  "id": "E073CC",
+  "jp": "アンシャ化",
+  "en": "Amsha Form"
+ },
+ {
+  "id": "E073E0",
+  "jp": "ワイヴァーン化",
+  "en": "Wyvern Form"
+ },
+ {
+  "id": "E073F4",
+  "jp": "チャプチャプ",
+  "en": "Splish Splash"
+ },
+ {
+  "id": "E07408",
+  "jp": "ランランラン",
+  "en": "La La La"
+ },
+ {
+  "id": "E0741C",
+  "jp": "サラマンダー化",
+  "en": "Salamander Form"
+ },
+ {
+  "id": "E07430",
+  "jp": "ロイヤル化",
+  "en": "Royal Form"
+ },
+ {
+  "id": "E07444",
+  "jp": "かみつき草化",
+  "en": "Snapweed Form"
+ },
+ {
+  "id": "E07458",
+  "jp": "入滅",
+  "en": "Nirvana"
+ },
+ {
+  "id": "E0746C",
+  "jp": "ヒカリヲマトウ",
+  "en": "Clad in Light"
+ },
+ {
+  "id": "E07480",
+  "jp": "骸骨兵",
+  "en": "Skeleton"
+ },
+ {
+  "id": "E07494",
+  "jp": "キツネ呼ぶ",
+  "en": "Call Fox"
+ },
+ {
+  "id": "E074A8",
+  "jp": "ヤギ呼ぶ",
+  "en": "Call Goat"
+ },
+ {
+  "id": "E074BC",
+  "jp": "ヴァルナ呼ぶ",
+  "en": "Call Varuna"
+ },
+ {
+  "id": "E074D0",
+  "jp": "アリマン呼ぶ",
+  "en": "Call Aryaman"
+ },
+ {
+  "id": "E074E4",
+  "jp": "チキン呼ぶ",
+  "en": "Call Chicken"
+ },
+ {
+  "id": "E074F8",
+  "jp": "青いヴァルナ",
+  "en": "Blue Varuna"
+ },
+ {
+  "id": "E0750C",
+  "jp": "白いヴァルナ",
+  "en": "White Varuna"
+ },
+ {
+  "id": "E07520",
+  "jp": "タカを呼ぶ",
+  "en": "Call Hawk"
+ },
+ {
+  "id": "E07534",
+  "jp": "カエル化",
+  "en": "Frog Form"
+ },
+ {
+  "id": "E07548",
+  "jp": "ピチピチ",
+  "en": "Flip Flop"
+ },
+ {
+  "id": "E0755C",
+  "jp": "裏掛け",
+  "en": "Back Hook"
+ },
+ {
+  "id": "E07570",
+  "jp": "雲まとい",
+  "en": "Cloak of Cloud"
+ },
+ {
+  "id": "E07584",
+  "jp": "鉾突き",
+  "en": "Halberd Thrust"
+ },
+ {
+  "id": "E07598",
+  "jp": "火神がかり",
+  "en": "Fire God Trance"
+ },
+ {
+  "id": "E075AC",
+  "jp": "脅し舞い",
+  "en": "Menace Dance"
+ },
+ {
+  "id": "E075C0",
+  "jp": "神脅し舞い",
+  "en": "God Menace Dance"
+ },
+ {
+  "id": "E075D4",
+  "jp": "鳴く",
+  "en": "Cry"
+ },
+ {
+  "id": "E075E8",
+  "jp": "ハンティング",
+  "en": "Hunting"
+ },
+ {
+  "id": "E075FC",
+  "jp": "鷹落とし",
+  "en": "Hawk Drop"
+ },
+ {
+  "id": "E07610",
+  "jp": "対波紋",
+  "en": "Counter Ripple"
+ },
+ {
+  "id": "E07624",
+  "jp": "αバルカン",
+  "en": "Alpha Vulcan"
+ },
+ {
+  "id": "E07638",
+  "jp": "火種術",
+  "en": "Kindling Art"
+ },
+ {
+  "id": "E0764C",
+  "jp": "足ばらい",
+  "en": "Leg Sweep"
+ },
+ {
+  "id": "E07660",
+  "jp": "光の矢",
+  "en": "Arrow of Light"
+ },
+ {
+  "id": "E07674",
+  "jp": "火の雨",
+  "en": "Rain of Fire"
+ },
+ {
+  "id": "E07688",
+  "jp": "巻き込み蹴り",
+  "en": "Reeling Kick"
+ },
+ {
+  "id": "E0769C",
+  "jp": "神鷹の舞い",
+  "en": "Sacred Hawk"
+ },
+ {
+  "id": "E076B0",
+  "jp": "首つかみ投げ",
+  "en": "Neck Throw"
+ },
+ {
+  "id": "E076C4",
+  "jp": "回し投げ",
+  "en": "Spin Throw"
+ },
+ {
+  "id": "E076D8",
+  "jp": "裏投げ",
+  "en": "Back Throw"
+ },
+ {
+  "id": "E076EC",
+  "jp": "体当て",
+  "en": "Body Blow"
+ },
+ {
+  "id": "E07700",
+  "jp": "モゾモゾ弾",
+  "en": "Squirm Shot"
+ },
+ {
+  "id": "E07714",
+  "jp": "モゾモゾ弾＋",
+  "en": "Squirm Shot +"
+ },
+ {
+  "id": "E07728",
+  "jp": "くるくるパンッ",
+  "en": "Twirly Bang"
+ },
+ {
+  "id": "E0773C",
+  "jp": "超くるくるパンッ",
+  "en": "Mega Twirly Bang"
+ },
+ {
+  "id": "E07750",
+  "jp": "アスラ火",
+  "en": "Asura Fire"
+ },
+ {
+  "id": "E07764",
+  "jp": "華円魔陣",
+  "en": "Flower Circle"
+ },
+ {
+  "id": "E07778",
+  "jp": "砂浴び",
+  "en": "Sand Bath"
+ },
+ {
+  "id": "E0778C",
+  "jp": "跳び蹴り",
+  "en": "Jump Kick"
+ },
+ {
+  "id": "E077A0",
+  "jp": "ブクブク",
+  "en": "Bubble Bubble"
+ },
+ {
+  "id": "E077B4",
+  "jp": "超おたまロケット",
+  "en": "Mega Tad Rocket"
+ },
+ {
+  "id": "E077C8",
+  "jp": "噛んでペッ",
+  "en": "Chew and Spit"
+ },
+ {
+  "id": "E077DC",
+  "jp": "口の中でビーム",
+  "en": "Mouth Beam"
+ },
+ {
+  "id": "E077F0",
+  "jp": "ヒヨコビーム",
+  "en": "Chick Beam"
+ },
+ {
+  "id": "E07804",
+  "jp": "蛇頭つぶし",
+  "en": "Snakehead Crush"
+ },
+ {
+  "id": "E07818",
+  "jp": "α弾",
+  "en": "Alpha Shot"
+ },
+ {
+  "id": "E0782C",
+  "jp": "α弾＋",
+  "en": "Alpha Shot +"
+ },
+ {
+  "id": "E07840",
+  "jp": "ケロケロ",
+  "en": "Ribbit"
+ },
+ {
+  "id": "E07854",
+  "jp": "ピョン",
+  "en": "Hop"
+ },
+ {
+  "id": "E07868",
+  "jp": "βバルカン",
+  "en": "Beta Vulcan"
+ },
+ {
+  "id": "E0787C",
+  "jp": "βバルカン＋",
+  "en": "Beta Vulcan +"
+ },
+ {
+  "id": "E07890",
+  "jp": "ブレス",
+  "en": "Breath"
+ },
+ {
+  "id": "E078A4",
+  "jp": "直下ブレス",
+  "en": "Down Breath"
+ },
+ {
+  "id": "E078B8",
+  "jp": "ドラゴンブレス",
+  "en": "Dragon Breath"
+ },
+ {
+  "id": "E078CC",
+  "jp": "トカゲ火",
+  "en": "Lizard Fire"
+ },
+ {
+  "id": "E078E0",
+  "jp": "とりつく",
+  "en": "Possess"
+ },
+ {
+  "id": "E078F4",
+  "jp": "吸い取る",
+  "en": "Suck Up"
+ },
+ {
+  "id": "E07908",
+  "jp": "スタンリーブ",
+  "en": "Stun Leave"
+ },
+ {
+  "id": "E0791C",
+  "jp": "巻き込み投げ",
+  "en": "Reeling Throw"
+ },
+ {
+  "id": "E07930",
+  "jp": "オス脅し",
+  "en": "Male Menace"
+ },
+ {
+  "id": "E07944",
+  "jp": "四本つかみ",
+  "en": "Four-Arm Grab"
+ },
+ {
+  "id": "E07958",
+  "jp": "八本つかみ投げ",
+  "en": "Eight-Arm Throw"
+ },
+ {
+  "id": "E0796C",
+  "jp": "ビリビリ",
+  "en": "Zap Zap"
+ },
+ {
+  "id": "E07980",
+  "jp": "天の光",
+  "en": "Light of Heaven"
+ },
+ {
+  "id": "E07994",
+  "jp": "背当て",
+  "en": "Back Blow"
+ },
+ {
+  "id": "E079A8",
+  "jp": "糸操術",
+  "en": "Thread Art"
+ },
+ {
+  "id": "E079BC",
+  "jp": "回転投げ",
+  "en": "Rolling Throw"
+ },
+ {
+  "id": "E079D0",
+  "jp": "Ｖ・ウェブ",
+  "en": "V-Web"
+ },
+ {
+  "id": "E079E4",
+  "jp": "シロキヒカリ",
+  "en": "White Light"
+ },
+ {
+  "id": "E079F8",
+  "jp": "ヒカリノツバサ",
+  "en": "Wings of Light"
+ },
+ {
+  "id": "E07A0C",
+  "jp": "レーザーパルス",
+  "en": "Laser Pulse"
+ },
+ {
+  "id": "E07A20",
+  "jp": "サテライト",
+  "en": "Satellite"
+ },
+ {
+  "id": "E07A34",
+  "jp": "通常攻撃上段",
+  "en": "High Attack"
+ },
+ {
+  "id": "E07A48",
+  "jp": "通常攻撃下段",
+  "en": "Low Attack"
+ },
+ {
+  "id": "E07A5C",
+  "jp": "武器ＬＶ１",
+  "en": "Weapon LV1"
+ },
+ {
+  "id": "E07A70",
+  "jp": "武器ＬＶ２",
+  "en": "Weapon LV2"
+ },
+ {
+  "id": "E07A84",
+  "jp": "武器ＬＶ３",
+  "en": "Weapon LV3"
+ },
+ {
+  "id": "E07A98",
+  "jp": "武器ＬＶ４",
+  "en": "Weapon LV4"
+ },
+ {
+  "id": "E07AAC",
+  "jp": "武器ＬＶ５",
+  "en": "Weapon LV5"
+ },
+ {
+  "id": "E07AC0",
+  "jp": "調理ＬＶ１",
+  "en": "Cooking LV1"
+ },
+ {
+  "id": "E07AD4",
+  "jp": "調理ＬＶ２",
+  "en": "Cooking LV2"
+ },
+ {
+  "id": "E07AE8",
+  "jp": "調理ＬＶ３",
+  "en": "Cooking LV3"
+ },
+ {
+  "id": "E07AFC",
+  "jp": "調理ＬＶ４",
+  "en": "Cooking LV4"
+ },
+ {
+  "id": "E07B10",
+  "jp": "調理ＬＶ５",
+  "en": "Cooking LV5"
+ },
+ {
+  "id": "E07B24",
+  "jp": "呪医ＬＶ１",
+  "en": "Shaman LV1"
+ },
+ {
+  "id": "E07B38",
+  "jp": "呪医ＬＶ２",
+  "en": "Shaman LV2"
+ },
+ {
+  "id": "E07B4C",
+  "jp": "呪医ＬＶ３",
+  "en": "Shaman LV3"
+ },
+ {
+  "id": "E07B60",
+  "jp": "呪医ＬＶ４",
+  "en": "Shaman LV4"
+ },
+ {
+  "id": "E07B74",
+  "jp": "呪医ＬＶ５",
+  "en": "Shaman LV5"
+ },
+ {
+  "id": "E07B88",
+  "jp": "家畜ＬＶ１",
+  "en": "Livestock LV1"
+ },
+ {
+  "id": "E07B9C",
+  "jp": "家畜ＬＶ２",
+  "en": "Livestock LV2"
+ },
+ {
+  "id": "E07BB0",
+  "jp": "家畜ＬＶ３",
+  "en": "Livestock LV3"
+ },
+ {
+  "id": "E07BC4",
+  "jp": "家畜ＬＶ４",
+  "en": "Livestock LV4"
+ },
+ {
+  "id": "E07BD8",
+  "jp": "家畜ＬＶ５",
+  "en": "Livestock LV5"
+ },
+ {
+  "id": "E07BEC",
+  "jp": "服飾ＬＶ１",
+  "en": "Clothing LV1"
+ },
+ {
+  "id": "E07C00",
+  "jp": "服飾ＬＶ２",
+  "en": "Clothing LV2"
+ },
+ {
+  "id": "E07C14",
+  "jp": "服飾ＬＶ３",
+  "en": "Clothing LV3"
+ },
+ {
+  "id": "E07C28",
+  "jp": "服飾ＬＶ４",
+  "en": "Clothing LV4"
+ },
+ {
+  "id": "E07C3C",
+  "jp": "服飾ＬＶ５",
+  "en": "Clothing LV5"
+ }
+]

@@ -1,0 +1,487 @@
+[
+ {
+  "screen": "title",
+  "note": "Pictures only",
+  "elements": [
+   {
+    "id": "title_logo",
+    "box": [
+     8,
+     8,
+     268,
+     64
+    ],
+    "max_chars_cells": null,
+    "source": "COMMON/TITLE.TIM, redrawn by tools/images.py"
+   },
+   {
+    "id": "load_game",
+    "box": [
+     262,
+     134,
+     30,
+     18
+    ],
+    "max_chars_cells": null,
+    "source": "image, original English"
+   },
+   {
+    "id": "start_game",
+    "box": [
+     262,
+     168,
+     34,
+     18
+    ],
+    "max_chars_cells": null,
+    "source": "image, original English"
+   },
+   {
+    "id": "free_battle",
+    "box": [
+     262,
+     203,
+     40,
+     18
+    ],
+    "max_chars_cells": null,
+    "source": "image, original English"
+   }
+  ]
+ },
+ {
+  "screen": "name_entry",
+  "note": "60 cells, 10 per row, 2 pages",
+  "elements": [
+   {
+    "id": "prompt",
+    "box": [
+     21,
+     10,
+     96,
+     30
+    ],
+    "max_chars_cells": "8x2",
+    "source": "E009D4"
+   },
+   {
+    "id": "name",
+    "box": [
+     91,
+     66,
+     132,
+     14
+    ],
+    "max_chars_cells": "8",
+    "source": "player name"
+   },
+   {
+    "id": "grid",
+    "box": [
+     91,
+     81,
+     132,
+     86
+    ],
+    "max_chars_cells": "10x6",
+    "source": "ED9974, second page ED99ED (NAMETAB in tools/build.py)"
+   }
+  ]
+ },
+ {
+  "screen": "class_select",
+  "note": "",
+  "elements": [
+   {
+    "id": "prompt",
+    "box": [
+     21,
+     10,
+     96,
+     30
+    ],
+    "max_chars_cells": "8x2",
+    "source": "E00A28"
+   },
+   {
+    "id": "stats",
+    "box": [
+     140,
+     81,
+     110,
+     44
+    ],
+    "max_chars_cells": null,
+    "source": "class table"
+   },
+   {
+    "id": "description",
+    "box": [
+     61,
+     174,
+     192,
+     44
+    ],
+    "max_chars_cells": "16x3",
+    "source": "class descriptions"
+   }
+  ]
+ },
+ {
+  "screen": "story",
+  "note": "Dialogue window, variable width font",
+  "elements": [
+   {
+    "id": "portrait",
+    "box": [
+     20,
+     177,
+     56,
+     54
+    ],
+    "max_chars_cells": null,
+    "source": "speaker number"
+   },
+   {
+    "id": "text",
+    "box": [
+     93,
+     182,
+     192,
+     45
+    ],
+    "max_chars_cells": "16x3",
+    "source": "D records of DIALOGT*"
+   },
+   {
+    "id": "next_mark",
+    "box": [
+     279,
+     217,
+     14,
+     14
+    ],
+    "max_chars_cells": null,
+    "source": "image"
+   }
+  ]
+ },
+ {
+  "screen": "map",
+  "note": "Numbers are drawn by the game",
+  "elements": [
+   {
+    "id": "leader",
+    "box": [
+     6,
+     10,
+     72,
+     110
+    ],
+    "max_chars_cells": null,
+    "source": "party leader"
+   },
+   {
+    "id": "find_message",
+    "box": [
+     108,
+     60,
+     96,
+     34
+    ],
+    "max_chars_cells": "8x2",
+    "source": "messages such as \"found!\""
+   },
+   {
+    "id": "resources",
+    "box": [
+     250,
+     76,
+     60,
+     32
+    ],
+    "max_chars_cells": null,
+    "source": "words are images"
+   },
+   {
+    "id": "abilities",
+    "box": [
+     234,
+     126,
+     76,
+     82
+    ],
+    "max_chars_cells": null,
+    "source": "words are images"
+   }
+  ]
+ },
+ {
+  "screen": "town",
+  "note": "",
+  "elements": [
+   {
+    "id": "town_name",
+    "box": [
+     29,
+     38,
+     72,
+     14
+    ],
+    "max_chars_cells": "6",
+    "source": "town names"
+   },
+   {
+    "id": "facility",
+    "box": [
+     53,
+     55,
+     72,
+     14
+    ],
+    "max_chars_cells": "6",
+    "source": "E01298 to E012C8"
+   },
+   {
+    "id": "money",
+    "box": [
+     204,
+     38,
+     74,
+     32
+    ],
+    "max_chars_cells": null,
+    "source": "numbers"
+   }
+  ]
+ },
+ {
+  "screen": "npc_talk",
+  "note": "",
+  "elements": [
+   {
+    "id": "caravan",
+    "box": [
+     29,
+     38,
+     72,
+     14
+    ],
+    "max_chars_cells": "6",
+    "source": "caravan names"
+   },
+   {
+    "id": "text",
+    "box": [
+     61,
+     164,
+     192,
+     45
+    ],
+    "max_chars_cells": "16x3",
+    "source": "D records of DIALOGP*"
+   }
+  ]
+ },
+ {
+  "screen": "barter",
+  "note": "",
+  "elements": [
+   {
+    "id": "choice",
+    "box": [
+     109,
+     102,
+     96,
+     32
+    ],
+    "max_chars_cells": "8x2",
+    "source": "Barter, Battle"
+   }
+  ]
+ },
+ {
+  "screen": "sell",
+  "note": "",
+  "elements": [
+   {
+    "id": "item",
+    "box": [
+     21,
+     8,
+     96,
+     14
+    ],
+    "max_chars_cells": "8",
+    "source": "item names"
+   },
+   {
+    "id": "value",
+    "box": [
+     21,
+     25,
+     96,
+     14
+    ],
+    "max_chars_cells": "4, number at cell 4",
+    "source": "E01AC4"
+   },
+   {
+    "id": "money",
+    "box": [
+     204,
+     8,
+     74,
+     32
+    ],
+    "max_chars_cells": null,
+    "source": "numbers"
+   },
+   {
+    "id": "description",
+    "box": [
+     61,
+     182,
+     192,
+     45
+    ],
+    "max_chars_cells": "16x3",
+    "source": "item descriptions"
+   }
+  ]
+ },
+ {
+  "screen": "camp_menu",
+  "note": "",
+  "elements": [
+   {
+    "id": "commands",
+    "box": [
+     29,
+     8,
+     72,
+     82
+    ],
+    "max_chars_cells": "6x5",
+    "source": "Items, Members, E01F60 Library, E01F6C Collection, Settings"
+   }
+  ]
+ },
+ {
+  "screen": "library",
+  "note": "Page numbers at cells 5 and 7, slash at cell 6",
+  "elements": [
+   {
+    "id": "title",
+    "box": [
+     21,
+     8,
+     96,
+     14
+    ],
+    "max_chars_cells": "8",
+    "source": "E01B90"
+   },
+   {
+    "id": "entry",
+    "box": [
+     21,
+     25,
+     96,
+     14
+    ],
+    "max_chars_cells": "8",
+    "source": "entry titles"
+   }
+  ]
+ },
+ {
+  "screen": "battle",
+  "note": "",
+  "elements": [
+   {
+    "id": "hp",
+    "box": [
+     8,
+     16,
+     52,
+     10
+    ],
+    "max_chars_cells": null,
+    "source": "image, original English"
+   },
+   {
+    "id": "power",
+    "box": [
+     74,
+     16,
+     32,
+     10
+    ],
+    "max_chars_cells": null,
+    "source": "image, original English"
+   },
+   {
+    "id": "name",
+    "box": [
+     109,
+     8,
+     72,
+     12
+    ],
+    "max_chars_cells": "6",
+    "source": "names"
+   },
+   {
+    "id": "commands",
+    "box": [
+     109,
+     171,
+     72,
+     18
+    ],
+    "max_chars_cells": null,
+    "source": "icons"
+   },
+   {
+    "id": "command_name",
+    "box": [
+     109,
+     188,
+     96,
+     14
+    ],
+    "max_chars_cells": "8",
+    "source": "Attack, Defend, Special, Retreat"
+   }
+  ]
+ },
+ {
+  "screen": "battle_special",
+  "note": "",
+  "elements": [
+   {
+    "id": "specials",
+    "box": [
+     109,
+     171,
+     72,
+     18
+    ],
+    "max_chars_cells": null,
+    "source": "icons with cost"
+   },
+   {
+    "id": "special_name",
+    "box": [
+     109,
+     188,
+     96,
+     14
+    ],
+    "max_chars_cells": "8",
+    "source": "special move and spell names"
+   }
+  ]
+ }
+]

@@ -1,0 +1,6202 @@
+{
+"E009D4": {
+"c": 8,
+"r": 2,
+"t": "Enter your\nname"
+},
+"E00A08": {
+"c": 8,
+"r": 2,
+"t": "Choose an\nimage"
+},
+"E00A28": {
+"c": 8,
+"r": 2,
+"t": "Choose a\nclass"
+},
+"E00A48": {
+"c": 8,
+"r": 2,
+"t": "Choose a\nparty"
+},
+"E00A68": "Oasis 1",
+"E00A74": "Oasis 2",
+"E00A80": "Oasis 3",
+"E00A8C": "Oasis 4",
+"E00A98": "Oasis 5",
+"E00AA4": {
+"c": 8,
+"r": 2,
+"t": "No memory\ncard inserted"
+},
+"E00AE4": {
+"c": 8,
+"pad": 8,
+"r": 2,
+"t": "Unused\n"
+},
+"E00B04": {
+"c": 8,
+"pad": 8,
+"r": 2,
+"t": "Used\n"
+},
+"E00B24": {
+"c": 8,
+"r": 2,
+"t": "Loading\nfailed"
+},
+"E00B44": {
+"c": 8,
+"r": 2,
+"t": "No data\nfound"
+},
+"E00B60": "Loading",
+"E00B70": "Checking",
+"E00B80": {
+"c": 8,
+"r": 2,
+"t": "Load which\nfile?"
+},
+"E00B9C": {
+"c": 6,
+"r": 2,
+"t": "Player 1\nSelect data"
+},
+"E00BB4": {
+"c": 6,
+"r": 2,
+"t": "Player 2\nSelect data"
+},
+"E00BCC": {
+"c": 8,
+"r": 2,
+"t": "Please swap the\nmemory card"
+},
+"E00C18": "Searching...",
+"E00C28": "Not found!",
+"E00C34": "Wits up!",
+"E011A4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Clerk"
+},
+"E011C4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Storyteller"
+},
+"E011D4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Informant"
+},
+"E011E4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Guildmaster"
+},
+"E011F4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Present Map"
+},
+"E01204": {
+"c": 8,
+"r": 3,
+"t": "\nBy collection\n("
+},
+"E0121C": {
+"c": 8,
+"r": 3,
+"t": "\nThis area is\nestablished!"
+},
+"E0123C": "Bargaining...",
+"E0124C": "Charm up!",
+"E01260": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Deal failed!"
+},
+"E01274": {
+"c": 8,
+"r": 2,
+"t": "Deal failed\n"
+},
+"E01280": {
+"c": 8,
+"r": 1,
+"t": " lost"
+},
+"E0128C": {
+"c": 5,
+"r": 1,
+"t": "Barter LV "
+},
+"E01298": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Bazaar"
+},
+"E012A8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Serai"
+},
+"E012B8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Stand"
+},
+"E012C8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Town Gate"
+},
+"E012D8": "The town grew!",
+"E012EC": {
+"c": 8,
+"r": 1,
+"t": "Discard map"
+},
+"E01870": "Victory!",
+"E01880": "Food stolen!",
+"E01AA4": "Use Item",
+"E01AC4": "Value:",
+"E01AD0": {
+"c": 16,
+"r": 3,
+"t": "Items beyond the blue area will be dropped each time you move."
+},
+"E01B0C": "Give to whom?",
+"E01B20": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Move where?"
+},
+"E01B34": {
+"c": 16,
+"r": 1,
+"t": "Removing the captive."
+},
+"E01B50": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "View whom?"
+},
+"E01B64": "Discarded",
+"E01B70": "Removed",
+"E01B80": "Moved",
+"E01B90": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Library         /"
+},
+"E01BA4": {
+"c": 7,
+"pad": 7,
+"r": 1,
+"t": "Towns"
+},
+"E01BB4": {
+"c": 7,
+"pad": 7,
+"r": 1,
+"t": "Ruins"
+},
+"E01BC4": "Party",
+"E01BE4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Collection"
+},
+"E01C0C": {
+"c": 16,
+"r": 3,
+"t": "The collection items you get are kept here."
+},
+"E01C40": "Oasis 1",
+"E01C4C": "Oasis 2",
+"E01C58": "Oasis 3",
+"E01C64": "Oasis 4",
+"E01C70": "Oasis 5",
+"E01C7C": "Format",
+"E01C8C": "Cancel",
+"E01C98": {
+"c": 9,
+"r": 1,
+"t": " Around Ilavrita"
+},
+"E01CAC": {
+"c": 9,
+"r": 1,
+"t": " Ramyakan Road"
+},
+"E01CC0": {
+"c": 9,
+"r": 1,
+"t": " Land of Daitya"
+},
+"E01CD4": {
+"c": 9,
+"r": 1,
+"t": " Tropical Bharata"
+},
+"E01CE4": {
+"c": 9,
+"r": 1,
+"t": " Vritra's Back"
+},
+"E01CF4": {
+"c": 11,
+"r": 1,
+"t": " Twilit Uttarakhand"
+},
+"E01D0C": {
+"c": 11,
+"r": 1,
+"t": " Heaven Trailokya"
+},
+"E01D24": {
+"c": 9,
+"r": 1,
+"t": " Training Area"
+},
+"E01D30": {
+"c": 8,
+"r": 2,
+"t": "No memory\ncard inserted"
+},
+"E01D70": {
+"c": 8,
+"pad": 8,
+"r": 2,
+"t": "Unused\n"
+},
+"E01D90": {
+"c": 8,
+"pad": 8,
+"r": 2,
+"t": "Used\n"
+},
+"E01DB0": {
+"c": 8,
+"r": 2,
+"t": "Save where?"
+},
+"E01DCC": "Saving",
+"E01DDC": {
+"c": 8,
+"r": 2,
+"t": "Saving was\nstopped"
+},
+"E01DFC": "Checking",
+"E01E0C": {
+"c": 8,
+"r": 2,
+"t": "Formatting\nfailed"
+},
+"E01E2C": {
+"c": 8,
+"r": 2,
+"t": "Formatting"
+},
+"E01E44": {
+"c": 8,
+"r": 2,
+"t": "Formatting was\nstopped"
+},
+"E01E64": "Saved",
+"E01E70": {
+"c": 8,
+"r": 2,
+"t": "Card is not\nformatted"
+},
+"E01E90": {
+"c": 8,
+"r": 2,
+"t": "This data\nalready exists"
+},
+"E01EAC": {
+"c": 8,
+"r": 2,
+"t": "Not enough\nfree blocks"
+},
+"E01ECC": {
+"c": 8,
+"r": 2,
+"t": "Vibration\nis now on"
+},
+"E01EEC": {
+"c": 8,
+"r": 2,
+"t": "Vibration\nis now off"
+},
+"E01F10": "Vibration",
+"E01F24": "Memory Card",
+"E01F34": "Settings",
+"E01F40": "Items",
+"E01F50": "Members",
+"E01F60": "Library",
+"E01F6C": "Collection",
+"E02228": "　　obtained",
+"E02278": {
+"c": 3,
+"r": 3,
+"t": "Type\nGear\nSkill"
+},
+"E022E4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Bone"
+},
+"E022F4": {
+"c": 16,
+"r": 3,
+"t": "A beast's thighbone. Someone with the Weapon skill can make a club of it."
+},
+"E02334": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Marmot"
+},
+"E02344": {
+"c": 16,
+"r": 3,
+"t": "A big rodent of the steppe. With the Cooking skill it becomes food."
+},
+"E02384": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Great Bird"
+},
+"E02394": {
+"c": 16,
+"r": 3,
+"t": "A beautiful forest bird. Livestock skill 4 yields its feathers and tail."
+},
+"E023D4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Dung"
+},
+"E023E4": {
+"c": 16,
+"r": 3,
+"t": "Dung of a grazing animal. Someone with the Livestock skill makes fuel of it."
+},
+"E02420": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Hair"
+},
+"E02430": {
+"c": 16,
+"r": 3,
+"t": "Hair shed by livestock. The Clothing skill makes cord of it."
+},
+"E02468": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Carapace"
+},
+"E02478": {
+"c": 16,
+"r": 3,
+"t": "A stone shaped like a shell from the age of the gods. Weapon 2 makes armor."
+},
+"E024B8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Meat"
+},
+"E024C8": {
+"c": 16,
+"r": 3,
+"t": "Beast meat. It rots if left alone, so preserve it with Cooking skill 2."
+},
+"E02508": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Grass Seed"
+},
+"E02518": {
+"c": 16,
+"r": 3,
+"t": "A wild medicinal herb. Give it to a Shaman to make a magic seal."
+},
+"E02558": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Wild Dog"
+},
+"E02568": {
+"c": 16,
+"r": 3,
+"t": "Eats your bones and runs away. Livestock skill 3 makes it a watchdog."
+},
+"E025A4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hide"
+},
+"E025B4": {
+"c": 16,
+"r": 3,
+"t": "The hide of a beast. Clothing skill 2 makes beast gear of it."
+},
+"E025F0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Fang"
+},
+"E02600": {
+"c": 16,
+"r": 3,
+"t": "The fang of a meat-eating animal. Weapon skill 3 makes gear of it."
+},
+"E02640": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Pig"
+},
+"E02650": {
+"c": 16,
+"r": 3,
+"t": "A forest pig. Cooking skill 3 gets you meat, bone and gallstone."
+},
+"E02690": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Gallstone"
+},
+"E026A0": {
+"c": 16,
+"r": 3,
+"t": "A beast's gallstone. Shaman skill 3 makes a magic seal of it."
+},
+"E026D8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hawk"
+},
+"E026E8": {
+"c": 16,
+"r": 3,
+"t": "A captured hawk. Livestock skill 3 trains it as a hunting hawk."
+},
+"E02724": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Weave Grass"
+},
+"E02734": {
+"c": 16,
+"r": 3,
+"t": "Long, soft grass. Clothing skill 3 makes gear of it."
+},
+"E02774": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Vine"
+},
+"E02784": {
+"c": 16,
+"r": 3,
+"t": "Supple grass that twines around trees. Shaman 2 gets cord and seeds."
+},
+"E027C4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Mushroom"
+},
+"E027D4": {
+"c": 16,
+"r": 3,
+"t": "A forest mushroom. Cooking skill 4 takes out the poison so you can eat it."
+},
+"E02814": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Feather"
+},
+"E02824": {
+"c": 16,
+"r": 3,
+"t": "Feather of a great bird. Shaman skill 4 makes shining cloth of it."
+},
+"E0285C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Woody Vine"
+},
+"E0286C": {
+"c": 16,
+"r": 3,
+"t": "A vine like wood. Weapon skill 4 makes equipment of it."
+},
+"E028AC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Fur"
+},
+"E028BC": {
+"c": 16,
+"r": 3,
+"t": "A hide with the hair on. Clothing skill 4 parts it into hair and hide."
+},
+"E028FC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Horn"
+},
+"E0290C": {
+"c": 16,
+"r": 3,
+"t": "A stone beast horn from the age of the gods. Weapon skill 5 sharpens it."
+},
+"E02948": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "White Goat"
+},
+"E02958": {
+"c": 16,
+"r": 3,
+"t": "A goat with its hair on. Livestock skill 5 lets you take the hair."
+},
+"E02990": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Tail"
+},
+"E029A0": {
+"c": 16,
+"r": 3,
+"t": "Tail of a great bird. Clothing skill 5 makes gear of it."
+},
+"E029D8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Wild Horse"
+},
+"E029E8": {
+"c": 16,
+"r": 3,
+"t": "A captured horse. Livestock skill 2 trains it to pull a wagon."
+},
+"E02A24": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "White Grass"
+},
+"E02A34": {
+"c": 16,
+"r": 3,
+"t": "Soft white grass. Clothing skill 5 weaves beast gear of it."
+},
+"E02A74": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Trap"
+},
+"E02A84": {
+"c": 16,
+"r": 3,
+"t": "A rope for catching beasts. Equip it to capture weakened beasts in battle."
+},
+"E02AC4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Whistle"
+},
+"E02AD4": {
+"c": 16,
+"r": 3,
+"t": "A whistle carved from stone. Equip it to call an Ooze in battle."
+},
+"E02B14": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Absorb Staff"
+},
+"E02B24": {
+"c": 16,
+"r": 3,
+"t": "A seal that gathers magic power. Equip it to cast magic."
+},
+"E02B64": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Dung Picker"
+},
+"E02B74": {
+"c": 16,
+"r": 3,
+"t": "Turns goat dung into fuel by itself. A treasure of the gods' age, it seems."
+},
+"E02BA8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Milk Jar"
+},
+"E02BB8": {
+"c": 16,
+"r": 3,
+"t": "A strange jar that turns goats' milk into food by itself."
+},
+"E02BE8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Watchdog"
+},
+"E02BF8": {
+"c": 16,
+"r": 3,
+"t": "If you have one, it eats bones and catches marmots for you."
+},
+"E02C34": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Saluki"
+},
+"E02C44": {
+"c": 16,
+"r": 3,
+"t": "A superior breed of watchdog. It catches deer for you."
+},
+"E02C78": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Horse"
+},
+"E02C88": {
+"c": 16,
+"r": 3,
+"t": "Draft animal  Power 1\nTwo of them can pull one light container."
+},
+"E02CC8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Pegasus"
+},
+"E02CD8": {
+"c": 16,
+"r": 3,
+"t": "Draft animal  Power 2\nThick legs, twice a steppe horse's strength."
+},
+"E02D1C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Sky Horse"
+},
+"E02D2C": {
+"c": 16,
+"r": 3,
+"t": "Draft animal  Power 1\nA cold-land horse that can walk in snow."
+},
+"E02D68": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Shellhoof"
+},
+"E02D78": {
+"c": 16,
+"r": 3,
+"t": "Draft animal  Power 3\nPhantom steed: a pegasus-sky horse cross."
+},
+"E02DB0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Camel"
+},
+"E02DC0": {
+"c": 16,
+"r": 3,
+"t": "Draft animal  Power 1\nNeeded to cross the deserts of Ramyaka."
+},
+"E02E00": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Yak"
+},
+"E02E10": {
+"c": 16,
+"r": 3,
+"t": "Draft animal  Power 1\nNeeded to climb Vritra's Back."
+},
+"E02E50": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Milk"
+},
+"E02E60": {
+"c": 16,
+"r": 3,
+"t": "Goat's milk. It is used up as food, but it can't be stored."
+},
+"E02E9C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Dried Meat"
+},
+"E02EAC": {
+"c": 16,
+"r": 3,
+"t": "Becomes food. Wise travelers carry one, just in case."
+},
+"E02EE8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Rock Salt"
+},
+"E02EF8": {
+"c": 16,
+"r": 3,
+"t": "A lump of salt from a dried-up salt lake. Sell it for travel money."
+},
+"E02F2C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Silkworm"
+},
+"E02F3C": {
+"c": 16,
+"r": 3,
+"t": "The source of Kimpurusha's thread. A green wild insect."
+},
+"E02F70": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Trap Book"
+},
+"E02F80": {
+"c": 16,
+"r": 3,
+"t": "Teaches the skill of catching animals. With it you need no traps."
+},
+"E02FC0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Whistle Book"
+},
+"E02FD0": {
+"c": 16,
+"r": 3,
+"t": "One of the books of magic. Lets you call an Ooze without a whistle."
+},
+"E0300C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Absorb Book"
+},
+"E0301C": {
+"c": 16,
+"r": 3,
+"t": "A sage's book. Learn it and you can cast magic without the staff."
+},
+"E03058": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Weapon Book"
+},
+"E03068": {
+"c": 16,
+"r": 3,
+"t": "The book of weapons. It tells of the skills for making weapons."
+},
+"E0309C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Cooking Book"
+},
+"E030AC": {
+"c": 16,
+"r": 3,
+"t": "The book of cooking. It tells how to cook plants and animals."
+},
+"E030E0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Shaman Book"
+},
+"E030F0": {
+"c": 16,
+"r": 3,
+"t": "The book of the shaman. It tells how to work charms."
+},
+"E03120": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Animal Book"
+},
+"E03130": {
+"c": 16,
+"r": 3,
+"t": "The book of livestock. It tells how to keep animals and put them to use."
+},
+"E03170": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Clothes Book"
+},
+"E03180": {
+"c": 16,
+"r": 3,
+"t": "The book of clothing. It tells how to make wear from grass, hair and hide."
+},
+"E031C0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Forget"
+},
+"E031D0": {
+"c": 16,
+"r": 3,
+"t": "Your head goes \"boing.\" You forget every skill you have learned."
+},
+"E0320C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hunting Hawk"
+},
+"E0321C": {
+"c": 16,
+"r": 3,
+"t": "A hawk used for hunting. Equip it and it fights for you in battle."
+},
+"E03254": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Shiny Cloth"
+},
+"E03264": {
+"c": 16,
+"r": 3,
+"t": "Cloth made from bird tails. Clothing skill 4 makes gear of it."
+},
+"E032A4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Wootz Alloy"
+},
+"E032B4": {
+"c": 16,
+"r": 3,
+"t": "An alloy with Ayas gold in it. Weapon skill 5 makes a Mineral Cutter."
+},
+"E032F8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Meat Goat"
+},
+"E03308": {
+"c": 16,
+"r": 3,
+"t": "A goat with its hair removed. Cooking 5 gives hide, meat and horn."
+},
+"E03348": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Spiral Shell"
+},
+"E03358": {
+"c": 16,
+"r": 3,
+"t": "A big land snail. Livestock skill 2 splits it into carapace and fuel."
+},
+"E03390": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Cord"
+},
+"E033A0": {
+"c": 16,
+"r": 3,
+"t": "Cord braided from plants or hair. The Livestock skill makes traps of it."
+},
+"E033E0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Deer"
+},
+"E033F0": {
+"c": 16,
+"r": 3,
+"t": "Symbol of the forest's guardian god. It is sacrificed at festivals."
+},
+"E03430": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Cotton"
+},
+"E03440": {
+"c": 16,
+"r": 3,
+"t": "Cotton grown in Kimpurusha. It sells in Mahabhadra."
+},
+"E03478": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Cotton Cloth"
+},
+"E03488": {
+"c": 16,
+"r": 3,
+"t": "Cotton cloth made in Mahabhadra. In Ilavrita it is made into clothes."
+},
+"E034C8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Clothing"
+},
+"E034D8": {
+"c": 16,
+"r": 3,
+"t": "Fine goods of the ancient capital. Sells high in towns linked to the five cities."
+},
+"E03518": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hemp"
+},
+"E03528": {
+"c": 16,
+"r": 3,
+"t": "Kimpurusha's higher-grade product. This too goes to Mahabhadra."
+},
+"E03568": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hemp Cloth"
+},
+"E03578": {
+"c": 16,
+"r": 3,
+"t": "Lighter than cotton, with a simple feel. It is sent to the ancient capital."
+},
+"E035AC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hemp Clothes"
+},
+"E035BC": {
+"c": 16,
+"r": 3,
+"t": "It carries the capital's wealth. Traded for the goods of the five cities."
+},
+"E035F4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Silk Thread"
+},
+"E03604": {
+"c": 16,
+"r": 3,
+"t": "Twisted from what green caterpillars spin as they turn to pupae. Makes cloth."
+},
+"E03644": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Silk Cloth"
+},
+"E03654": {
+"c": 16,
+"r": 3,
+"t": "The finest cloth. It upheld the Oasis Road's glory in the gods' age."
+},
+"E03690": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Silk Fabric"
+},
+"E036A0": {
+"c": 16,
+"r": 3,
+"t": "Ilavrita's signature product. Only rich cities have any demand for it."
+},
+"E036E0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Alpine Violet"
+},
+"E036F0": {
+"c": 16,
+"r": 3,
+"t": "A highland plant. In Shveta it is made into a dye for fabric."
+},
+"E0372C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Snow Crystal"
+},
+"E0373C": {
+"c": 16,
+"r": 3,
+"t": "A blue alpine violet. Noble azure, for the robes of the ruling class."
+},
+"E03778": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Violet Red"
+},
+"E03788": {
+"c": 16,
+"r": 3,
+"t": "A red dye. It dyes the cloth of Ilavrita a soft pale pink."
+},
+"E037C4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Violet Blue"
+},
+"E037D4": {
+"c": 16,
+"r": 3,
+"t": "Noble azure. It is sent to Ilavrita as a material for masterworks."
+},
+"E03808": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hopper"
+},
+"E03818": {
+"c": 16,
+"r": 3,
+"t": "The second ingredient of perfume. It can be sold at Kusha Junction."
+},
+"E0384C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Frankincense"
+},
+"E0385C": {
+"c": 16,
+"r": 3,
+"t": "The raw material of perfume. Sent to Kusha Junction to make incense cake."
+},
+"E03894": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Incense Cake"
+},
+"E038A4": {
+"c": 16,
+"r": 3,
+"t": "Hardened extract of perfume. It is carried to Fort Plaksha."
+},
+"E038E0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Olive Oil"
+},
+"E038F0": {
+"c": 16,
+"r": 3,
+"t": "Incense cake is dissolved in it to make perfume. Take it to Plaksha."
+},
+"E03924": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Perfume"
+},
+"E03934": {
+"c": 16,
+"r": 3,
+"t": "The main product of the Ramyakans. For now, send it to the junction."
+},
+"E03974": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Cowrie"
+},
+"E03984": {
+"c": 16,
+"r": 3,
+"t": "The money of the sea people. It has value inland, so send it to the junction."
+},
+"E039BC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Coral"
+},
+"E039CC": {
+"c": 16,
+"r": 3,
+"t": "A curiosity as valuable as precious stones. Send it to the junction."
+},
+"E039FC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Pearl"
+},
+"E03A0C": {
+"c": 16,
+"r": 3,
+"t": "The jewels of the sea people. They are carried to Krauncha."
+},
+"E03A48": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Tortoise"
+},
+"E03A58": {
+"c": 16,
+"r": 3,
+"t": "The polished shell of a sea turtle. A simple Ramyakan craft."
+},
+"E03A94": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Dried Fish"
+},
+"E03AA4": {
+"c": 16,
+"r": 3,
+"t": "If you have it, those of the \"Bird Village\" may give you a rare treasure."
+},
+"E03AE4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Purple Shell"
+},
+"E03AF4": {
+"c": 16,
+"r": 3,
+"t": "A dye boiled out of small shells. The noblest color in the gods' age."
+},
+"E03B38": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Rare Stone"
+},
+"E03B48": {
+"c": 16,
+"r": 3,
+"t": "Rough stones for craftwork. Taken to Sutala and polished into gems."
+},
+"E03B88": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Gem"
+},
+"E03B98": {
+"c": 16,
+"r": 3,
+"t": "Polished stones are called gems. In Nitala they are inlaid in craftwork."
+},
+"E03BD8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Craftwork"
+},
+"E03BE8": {
+"c": 16,
+"r": 3,
+"t": "Craftwork made of metal. Assembled in Nitala, it becomes jewelry."
+},
+"E03C2C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Jewelry"
+},
+"E03C3C": {
+"c": 16,
+"r": 3,
+"t": "The main product of the Daitya region. Carried from Vitala to the capital."
+},
+"E03C7C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Tea"
+},
+"E03C8C": {
+"c": 16,
+"r": 3,
+"t": "Carried to Vitala. You ferment it, then drink what you steep in hot water."
+},
+"E03CD0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Rhino Horn"
+},
+"E03CE0": {
+"c": 16,
+"r": 3,
+"t": "Said to restore one's vigor. A high-class medicine."
+},
+"E03D10": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Timber"
+},
+"E03D20": {
+"c": 16,
+"r": 3,
+"t": "Fine material. Dried naturally in the hills, leaves and branches still on."
+},
+"E03D5C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Vessel"
+},
+"E03D6C": {
+"c": 16,
+"r": 3,
+"t": "A vessel carved from solid wood and polished. Lacquered in Mahatala."
+},
+"E03DA8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Lacquer Sap"
+},
+"E03DB8": {
+"c": 16,
+"r": 3,
+"t": "The finest sap, from the bottom of the falls called the Dragon's Pool."
+},
+"E03DEC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Lacquerware"
+},
+"E03DFC": {
+"c": 16,
+"r": 3,
+"t": "The forest country's main product. Taken to the capital from Bharata Junction."
+},
+"E03E3C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Fragrantwood"
+},
+"E03E4C": {
+"c": 16,
+"r": 3,
+"t": "Called agarwood. The tree changes in the ground and gives off a scent."
+},
+"E03E8C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Peacock"
+},
+"E03E9C": {
+"c": 16,
+"r": 3,
+"t": "A rare bird with a beautiful tail. Royalty once loved it as an ornament."
+},
+"E03EDC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Dried Fruit"
+},
+"E03EEC": {
+"c": 16,
+"r": 3,
+"t": "If you have it, the \"Yak Herders\" may give you a rare item."
+},
+"E03F2C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Ayas Plate"
+},
+"E03F3C": {
+"c": 16,
+"r": 3,
+"t": "A plate of Ayas gold. Worked in Saumya, it becomes a hard alloy."
+},
+"E03F74": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Green Gold"
+},
+"E03F84": {
+"c": 16,
+"r": 3,
+"t": "Gold ore. Shaman skill 4 makes a green magic seal of it."
+},
+"E03FB8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Blue Copper"
+},
+"E03FC8": {
+"c": 16,
+"r": 3,
+"t": "Copper ore. Shaman skill 4 makes a blue magic seal of it."
+},
+"E03FFC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Red Mercury"
+},
+"E0400C": {
+"c": 16,
+"r": 3,
+"t": "Mercury ore. Shaman skill 4 makes a red magic seal of it."
+},
+"E04044": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Yellow Brass"
+},
+"E04054": {
+"c": 16,
+"r": 3,
+"t": "Brass ore. Shaman skill 4 makes a yellow magic seal of it."
+},
+"E04090": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Gold Silver"
+},
+"E040A0": {
+"c": 16,
+"r": 3,
+"t": "Silver ore. Shaman skill 4 makes a gold magic seal of it."
+},
+"E040D4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Black Ayas"
+},
+"E040E4": {
+"c": 16,
+"r": 3,
+"t": "Black Ayas gold. It seems to have some magical power, but it's a mystery."
+},
+"E04128": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Slip Clay"
+},
+"E04138": {
+"c": 16,
+"r": 3,
+"t": "Raw material for pottery. It is mixed in Satya and sent to Tapo."
+},
+"E04174": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beryl Clay"
+},
+"E04184": {
+"c": 16,
+"r": 3,
+"t": "Clay for pottery. In Tapo it was said to be worth as much as chrysoberyl."
+},
+"E041C4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "White Sand"
+},
+"E041D4": {
+"c": 16,
+"r": 3,
+"t": "Mixed with Ayas gold to make wootz alloy. Taken to Fort Saumya."
+},
+"E0420C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Black Sand"
+},
+"E0421C": {
+"c": 16,
+"r": 3,
+"t": "Carried to Satya and kneaded with slip clay to make chrysoberyl clay."
+},
+"E04254": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Glaze"
+},
+"E04264": {
+"c": 16,
+"r": 3,
+"t": "This glaze is the real secret of Uttarakhand's famous porcelain."
+},
+"E042A4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Porcelain"
+},
+"E042B4": {
+"c": 16,
+"r": 3,
+"t": "Uttarakhand's main product. The art will be carried south and live on."
+},
+"E042F8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Jade Vessel"
+},
+"E04308": {
+"c": 16,
+"r": 3,
+"t": "A vessel carved and polished from jade, born of a craftsman's skill. Rank 3"
+},
+"E0434C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Cotton Comb"
+},
+"E0435C": {
+"c": 16,
+"r": 3,
+"t": "A comb used to pick cotton, thought up by a weaving girl.\nRank 2"
+},
+"E043A0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Turban"
+},
+"E043B0": {
+"c": 16,
+"r": 3,
+"t": "A travel hat brought by the nomads. It was the rage in the cities.  Rank 4"
+},
+"E043F4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beryl Cloth"
+},
+"E04404": {
+"c": 16,
+"r": 3,
+"t": "Cloth with a few metal threads scattered in it, to make it sparkle.  Rank 5"
+},
+"E04448": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hemp Paper"
+},
+"E04458": {
+"c": 16,
+"r": 3,
+"t": "Paper made from hemp fiber. Fine decorative paper, not for use.  Rank 4"
+},
+"E0449C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Trinket Box"
+},
+"E044AC": {
+"c": 16,
+"r": 3,
+"t": "A small case made with lacquer skills that came from Bharata.\nRank 4"
+},
+"E044F0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beryl Robe"
+},
+"E04500": {
+"c": 16,
+"r": 3,
+"t": "A robe of rare beryl cloth, less to wear than to show off.\nRank 7"
+},
+"E04544": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Parka's Silk"
+},
+"E04554": {
+"c": 16,
+"r": 3,
+"t": "A silk robe the famed poet Parka is said to have loved.\nRank 6"
+},
+"E04598": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Sage's Robe"
+},
+"E045A8": {
+"c": 16,
+"r": 3,
+"t": "A robe worn by holy sages. Most of the sages moved south.\nRank 7"
+},
+"E045EC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Sheer Silk"
+},
+"E045FC": {
+"c": 16,
+"r": 3,
+"t": "A cloth robe so thin and lovely that you can almost see through it.  Rank 8"
+},
+"E04640": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Lulu's Gown"
+},
+"E04650": {
+"c": 16,
+"r": 3,
+"t": "Nightwear loved by Lulu, famed temptress of the steppe war days.  Rank 8"
+},
+"E04694": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Purple Silk"
+},
+"E046A4": {
+"c": 16,
+"r": 3,
+"t": "A silk robe dyed purple, the noble color in the age of the gods.  Rank 9"
+},
+"E046E8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Purple Crown"
+},
+"E046F8": {
+"c": 16,
+"r": 3,
+"t": "A replica of the ancient crown worn by the ruling class.\nRank 9"
+},
+"E0473C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Dolva's Flag"
+},
+"E0474C": {
+"c": 16,
+"r": 3,
+"t": "Collector's copy of the flag of Dolva, the holy sage called a Messenger of Light.  Rank 9"
+},
+"E04790": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Seal of Light"
+},
+"E047A0": {
+"c": 16,
+"r": 3,
+"t": "The light of knowledge, holding all the Oasis Road's Seeds of Light.  Rank 9"
+},
+"E047E4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Violet Bowl"
+},
+"E047F4": {
+"c": 16,
+"r": 3,
+"t": "A bowl stained with color when alpine violets were picked.\nRank 2"
+},
+"E04838": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Violet Bulb"
+},
+"E04848": {
+"c": 16,
+"r": 3,
+"t": "An alpine violet bulb. It sprouts in lands where winter comes.\nRank 3"
+},
+"E0488C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Huge Crystal"
+},
+"E0489C": {
+"c": 16,
+"r": 3,
+"t": "A big crystal that has taken in the essence of violet red.\nRank 3"
+},
+"E048E0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Blue Crystal"
+},
+"E048F0": {
+"c": 16,
+"r": 3,
+"t": "A big crystal of violet blue. The crystal part is just salt.\nRank 4"
+},
+"E04934": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Cowrie Flute"
+},
+"E04944": {
+"c": 16,
+"r": 3,
+"t": "A shell flute used by Ramyakans, made from a fossil shell.\nRank 8"
+},
+"E04988": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Shell Bowl"
+},
+"E04998": {
+"c": 16,
+"r": 3,
+"t": "A bowl polished out of seashell. Some have fine carvings.\nRank 2"
+},
+"E049DC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Scent Set"
+},
+"E049EC": {
+"c": 16,
+"r": 3,
+"t": "Different kinds of perfume put together in one set.\nRank 8"
+},
+"E04A30": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Wing Brooch"
+},
+"E04A40": {
+"c": 16,
+"r": 3,
+"t": "An ornament made from thin insect wings. For giving as a present.  Rank 7"
+},
+"E04A84": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Local Scent"
+},
+"E04A94": {
+"c": 16,
+"r": 3,
+"t": "Made by a lone perfumer from local ingredients.\nRank 8"
+},
+"E04AD8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hair Oil"
+},
+"E04AE8": {
+"c": 16,
+"r": 3,
+"t": "A cosmetic of olive oil, the main product here, mixed with herbs.  Rank 6"
+},
+"E04B2C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Huey No. 5"
+},
+"E04B3C": {
+"c": 16,
+"r": 3,
+"t": "A revival of the scent loved by the Ramyakan high priest Huey.  Rank 9"
+},
+"E04B80": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Rose Quartz"
+},
+"E04B90": {
+"c": 16,
+"r": 3,
+"t": "A large crystal found once in a while in mineral strata.\nRank 6"
+},
+"E04BD4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Bug in Amber"
+},
+"E04BE4": {
+"c": 16,
+"r": 3,
+"t": "Amber with a little insect inside. They call it a god's prank.\nRank 5"
+},
+"E04C28": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Comb"
+},
+"E04C38": {
+"c": 16,
+"r": 3,
+"t": "A comb with the wild animal designs the people of Daitya love.  Rank 7"
+},
+"E04C7C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Star Staff"
+},
+"E04C8C": {
+"c": 16,
+"r": 3,
+"t": "A Daityan measuring staff, held by sages who read the stars.\nRank 9"
+},
+"E04CD0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Wood Statue"
+},
+"E04CE0": {
+"c": 16,
+"r": 3,
+"t": "A simple folk craft made by woodcutters.\nRank 3"
+},
+"E04D24": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Tannin Bowl"
+},
+"E04D34": {
+"c": 16,
+"r": 3,
+"t": "Coated with persimmon tannin, not lacquer. Blackens with time.  Rank 5"
+},
+"E04D78": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Medicine Box"
+},
+"E04D88": {
+"c": 16,
+"r": 3,
+"t": "A gem of blue-black lacquerware. Popular with travelers.\nRank 7"
+},
+"E04DCC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Indigo Bowl"
+},
+"E04DDC": {
+"c": 16,
+"r": 3,
+"t": "Made with only the finest part of the lacquer. It gleams blue.\nRank 9"
+},
+"E04E20": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Face Powder"
+},
+"E04E30": {
+"c": 16,
+"r": 3,
+"t": "Powder made from the soil of a mine. It whitens the skin.\nRank 4"
+},
+"E04E74": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Snake Sword"
+},
+"E04E84": {
+"c": 16,
+"r": 3,
+"t": "A ritual knife decorated with wootz alloy.\nRank 9"
+},
+"E04EC8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Dragon Idol"
+},
+"E04ED8": {
+"c": 16,
+"r": 3,
+"t": "Made of raw Ayas gold. It is worth its weight in metal.\nRank 4"
+},
+"E04F1C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Bird Idol"
+},
+"E04F2C": {
+"c": 16,
+"r": 3,
+"t": "Plated with wootz alloy that never loses its shine.\nRank 7"
+},
+"E04F70": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Insect Idol"
+},
+"E04F80": {
+"c": 16,
+"r": 3,
+"t": "Carved from a big crystal found in a layer of white sand.\nRank 7"
+},
+"E04FC4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Metal Rudra"
+},
+"E04FD4": {
+"c": 16,
+"r": 3,
+"t": "A statue in honor of Rudra, who isn't counted among the Aditya.  Rank 6"
+},
+"E05018": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Metal Mitra"
+},
+"E05028": {
+"c": 16,
+"r": 3,
+"t": "Made in honor of Mitra, god of mountains. A design of old.\nRank 8"
+},
+"E0506C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Squid Flask"
+},
+"E0507C": {
+"c": 16,
+"r": 3,
+"t": "A flask made from the skin of an imaginary monster with ten legs.  Rank 6"
+},
+"E050C0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Coral Gem"
+},
+"E050D0": {
+"c": 16,
+"r": 3,
+"t": "A gem polished from the branch of a tree that grows in the sea.  Rank 5"
+},
+"E05114": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Black Pearl"
+},
+"E05124": {
+"c": 16,
+"r": 3,
+"t": "A black gem said to come from the throat of an all-mouth sea monster.  Rank 5"
+},
+"E05168": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Horn Carving"
+},
+"E05178": {
+"c": 16,
+"r": 3,
+"t": "A craft carved from rhino horn. The artisan's skill shines.\nRank 7"
+},
+"E051BC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Peacock Doll"
+},
+"E051CC": {
+"c": 16,
+"r": 3,
+"t": "A stuffed peacock, made to look as if it were alive.\nRank 5"
+},
+"E05210": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Acorn Charm"
+},
+"E05220": {
+"c": 16,
+"r": 3,
+"t": "A simple toy made of acorns hung on a string.\nRank 3"
+},
+"E05264": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hairpin"
+},
+"E05274": {
+"c": 16,
+"r": 3,
+"t": "A hairpin with a porcelain head. An Uttarakhand craft.\nRank 6"
+},
+"E052B8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Tea Set"
+},
+"E052C8": {
+"c": 16,
+"r": 3,
+"t": "Left over from the days when Uttarakhand boasted high culture.  Rank 8"
+},
+"E0530C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Ebony Pipe"
+},
+"E0531C": {
+"c": 16,
+"r": 3,
+"t": "A treasure from the gods' age, made with an art now lost.\nRank 6"
+},
+"E05360": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Fine Coat"
+},
+"E05370": {
+"c": 16,
+"r": 3,
+"t": "A dress coat made for rich folk outside the snow country.\nRank 8"
+},
+"E053B4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Feather Robe"
+},
+"E053C4": {
+"c": 16,
+"r": 3,
+"t": "The phantom silk said to be worn by Apsara, the celestial maiden.  Rank 5"
+},
+"E05408": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Blue Pearl"
+},
+"E05418": {
+"c": 16,
+"r": 3,
+"t": "A pearl of noble blue. Royals sought it out, and it's prized.\nRank 6"
+},
+"E0545C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Glass Carp"
+},
+"E0546C": {
+"c": 16,
+"r": 3,
+"t": "Glasswork beautifully colored with copper and other metals.\nRank 7"
+},
+"E054B0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Censer"
+},
+"E054C0": {
+"c": 16,
+"r": 3,
+"t": "A burner for scented wood. An antique from when incense was in style.  Rank 8"
+},
+"E05504": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Light Jewel"
+},
+"E05514": {
+"c": 16,
+"r": 3,
+"t": "A mysterious piece of work. A metal body of unknown origin.\nRank 9"
+},
+"E05558": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Green Seal"
+},
+"E05568": {
+"c": 16,
+"r": 3,
+"t": "Equip it to use green magic in battle."
+},
+"E05590": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Red Seal"
+},
+"E055A0": {
+"c": 16,
+"r": 3,
+"t": "Equip it to use red magic in battle."
+},
+"E055C8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Blue Seal"
+},
+"E055D8": {
+"c": 16,
+"r": 3,
+"t": "Equip it to use blue magic in battle."
+},
+"E05600": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Yellow Seal"
+},
+"E05610": {
+"c": 16,
+"r": 3,
+"t": "Equip it to use yellow magic in battle."
+},
+"E05638": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Gold Seal"
+},
+"E05648": {
+"c": 16,
+"r": 3,
+"t": "Equip it to use gold magic in battle."
+},
+"E05670": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Club"
+},
+"E05680": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +1  For people\nA club made of beast bone."
+},
+"E056B8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Knuckles"
+},
+"E056C8": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +2  For people\nSpiked gloves for driving off beasts."
+},
+"E0570C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Combat Knife"
+},
+"E0571C": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +3  For people\nMerchants carry it to fend off bandits."
+},
+"E05760": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Long Sword"
+},
+"E05770": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +4  Herders only\nA steel sword widely used in the war."
+},
+"E057B0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Master Sword"
+},
+"E057C0": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +5  Warriors only\nA fine piece forged by a top craftsman."
+},
+"E05800": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hard Sword"
+},
+"E05810": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +2  For people\nUnbreakable, by an art of the gods' age."
+},
+"E05850": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Stone Cutter"
+},
+"E05860": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +3  For people\nA blade for cutting hard mineral crystals."
+},
+"E058A4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hammer"
+},
+"E058B4": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +4  Herders only\nA hammer of great destructive force."
+},
+"E058EC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Wootz Sword"
+},
+"E058FC": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +5  Warriors only\nA fine piece forged of wootz alloy."
+},
+"E05940": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Ayas Sword"
+},
+"E05950": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +6  Warriors only\nA sword of the gods' age, no longer made."
+},
+"E05990": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Horn"
+},
+"E059A0": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +1  For beasts\nA beast's harness with spikes on it."
+},
+"E059E0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "3-Horn Helm"
+},
+"E059F0": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +2  For beasts\nThe same, with more spikes."
+},
+"E05A2C": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +3  For beasts\nFitted with a beast's light, strong horn."
+},
+"E05A6C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Iron Claws"
+},
+"E05A7C": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +4  For beasts\nA harness with metal arrowheads on it."
+},
+"E05ABC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Demon Horn"
+},
+"E05ACC": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +5  For beasts\nFitted with a horn that bears a curse."
+},
+"E05B0C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Rabies Bug"
+},
+"E05B1C": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +2  For beasts\nIts poison drives beasts into a rage."
+},
+"E05B58": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Rabid Mask"
+},
+"E05B68": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +3  For beasts\nA mask soaked in a rabid beast's blood."
+},
+"E05BA8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Demon Eye"
+},
+"E05BB8": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +4  For beasts\nA seal with a curse that excites beasts."
+},
+"E05BFC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Divine Soul"
+},
+"E05C0C": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +5  For beasts\nHolds the raging soul of a divine beast."
+},
+"E05C50": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Whip"
+},
+"E05C60": {
+"c": 16,
+"r": 3,
+"t": "Weapon  Attack +6  Herders only\nBelongs to the king who rules the beasts."
+},
+"E05C98": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Breastplate"
+},
+"E05CA8": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +1  For people\nA hunter's guard, worn to shoot a bow."
+},
+"E05CEC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Hard Leather"
+},
+"E05CFC": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +2  For people\nArmor made of leather and crab shell."
+},
+"E05D3C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Shoulder Mail"
+},
+"E05D4C": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +3  For people\nProtective gear against bandits."
+},
+"E05D84": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Herder Armor"
+},
+"E05D94": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +4  Herders only\nStandard gear for those going to war."
+},
+"E05DCC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Battle Suit"
+},
+"E05DDC": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +5  Warriors only\nHeavy cavalry armor against divine beasts."
+},
+"E05E1C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Waist Guard"
+},
+"E05E2C": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +2  For people\nMetal-plated armor to protect the hips."
+},
+"E05E68": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Reflex"
+},
+"E05E78": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +3  For people\nPolished armor that turns blows aside."
+},
+"E05EB8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Vritra Scale"
+},
+"E05EC8": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +4  Warriors only\nArmor made from the scales of Vritra."
+},
+"E05F0C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Goddess Mail"
+},
+"E05F1C": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +5  For people\nArmor worn by the goddess Akasha."
+},
+"E05F60": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Ancient Garb"
+},
+"E05F70": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +6  For people\nThe battle robe said to be worn by the Hari."
+},
+"E05FB4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Cap"
+},
+"E05FC4": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +1  For beasts\nA face bag for beasts."
+},
+"E05FF4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Apron"
+},
+"E06004": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +2  For beasts\nIt protects a beast around the neck."
+},
+"E06048": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Shoes"
+},
+"E06058": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +3  For beasts\nWire-lined wraps to protect the legs."
+},
+"E0609C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Cloak"
+},
+"E060AC": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +4  For beasts\nCloth armor for a beast's whole body."
+},
+"E060E4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Beast Collar"
+},
+"E060F4": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +5  For beasts\nA collar that makes it hard to approach."
+},
+"E06130": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Curse Cloak"
+},
+"E06140": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +2  For beasts\nA light cloth with a curse on it."
+},
+"E06178": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Holy Charm"
+},
+"E06188": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +3  Priests only\nA holy robe that guards its wearer."
+},
+"E061C4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Demon Belt"
+},
+"E061D4": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +4  For beasts\nA magic ring holding a demon beast's power."
+},
+"E06214": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Divine Crest"
+},
+"E06224": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +5  For beasts\nA seal holding a divine beast's soul."
+},
+"E06264": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Robe of Light"
+},
+"E06274": {
+"c": 16,
+"r": 3,
+"t": "Armor  Defense +6  For priests\nA robe with sacred magic on it."
+},
+"E062B0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Protogon"
+},
+"E062C0": {
+"c": 16,
+"r": 3,
+"t": "Battle wagon  Load 16\nA light chariot improved for battle."
+},
+"E062FC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Monocorn"
+},
+"E0630C": {
+"c": 16,
+"r": 3,
+"t": "Battle wagon  Load 16\nBuilt from beast bones of the gods' age."
+},
+"E0634C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Anguirus"
+},
+"E0635C": {
+"c": 16,
+"r": 3,
+"t": "Battle wagon  Load 24\nA medium tank with a big windshield."
+},
+"E0639C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Indira"
+},
+"E063AC": {
+"c": 16,
+"r": 3,
+"t": "Battle wagon  Load 24\nA heavy tank put together for combat."
+},
+"E063EC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Kaliya"
+},
+"E063FC": {
+"c": 16,
+"r": 3,
+"t": "Battle wagon  Load 24\nA fossil tank made by the gods' age arts."
+},
+"E0643C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Jester"
+},
+"E0644C": {
+"c": 16,
+"r": 3,
+"t": "Survey wagon  Load 16\nA wagon put together for exploring."
+},
+"E06484": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Propper"
+},
+"E06494": {
+"c": 16,
+"r": 3,
+"t": "Survey wagon  Load 16\nTwice the exploring power of the Jester."
+},
+"E064D0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Valmira"
+},
+"E064E0": {
+"c": 16,
+"r": 3,
+"t": "Survey wagon  Load 24\nThe same model that the sage Dolva used."
+},
+"E06520": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Paulya"
+},
+"E06530": {
+"c": 16,
+"r": 3,
+"t": "Survey wagon  Load 24\nMade of seashell, owned by the sea people."
+},
+"E06570": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Shailasta"
+},
+"E06580": {
+"c": 16,
+"r": 3,
+"t": "Survey wagon  Load 32\nA new model that travels like a bird."
+},
+"E065C0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Matry"
+},
+"E065D0": {
+"c": 16,
+"r": 3,
+"t": "Trade wagon  Load 24\nA very common traveling wagon."
+},
+"E0660C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Mary Ai"
+},
+"E0661C": {
+"c": 16,
+"r": 3,
+"t": "Trade wagon  Load 32\nSpiral-shell style, loved by a sea priest."
+},
+"E0665C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Christy"
+},
+"E0666C": {
+"c": 16,
+"r": 3,
+"t": "Trade wagon  Load 32\nPopular for its snail-like form."
+},
+"E066AC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Patny"
+},
+"E066BC": {
+"c": 16,
+"r": 3,
+"t": "Trade wagon  Load 40\nAn unusual type with round containers."
+},
+"E066FC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Ananta"
+},
+"E0670C": {
+"c": 16,
+"r": 3,
+"t": "Trade wagon  Load 40\nCalled the loveliest model of the gods' age."
+},
+"E0674C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Arnark"
+},
+"E0675C": {
+"c": 16,
+"r": 3,
+"t": "Battle wagon  Load 24\nThe gods' own all-purpose model."
+},
+"E06790": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Rekha Bow"
+},
+"E067A0": {
+"c": 16,
+"r": 3,
+"t": "Wagon weapon +1\nA tank bow that fires thin arrows in a row."
+},
+"E067D8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Flechette"
+},
+"E067E8": {
+"c": 16,
+"r": 3,
+"t": "Wagon weapon +2\nA strong weapon that fires powder rounds."
+},
+"E06820": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Ayuta Cannon"
+},
+"E06830": {
+"c": 16,
+"r": 3,
+"t": "Wagon weapon +3\nA battle weapon that fires powder shells."
+},
+"E06868": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Prayuta Gun"
+},
+"E06878": {
+"c": 16,
+"r": 3,
+"t": "Wagon weapon +4\nA precise weapon with flying ammunition."
+},
+"E068B8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Arbuda Gun"
+},
+"E068C8": {
+"c": 16,
+"r": 3,
+"t": "Wagon weapon +5\nA dread, cursed weapon firing arrows of light."
+},
+"E06908": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Vi"
+},
+"E06918": {
+"c": 16,
+"r": 3,
+"t": "Wagon weapon +6\nA sorcerous relic that shoots blue fire."
+},
+"E06950": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Chatur Gun"
+},
+"E06960": {
+"c": 16,
+"r": 3,
+"t": "Wagon weapon +7\nFires the arrows of the gods. Kills en masse."
+},
+"E069A0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Easy Survey"
+},
+"E069B0": {
+"c": 16,
+"r": 3,
+"t": "Wagon probe +1\nRaises exploring power by 1."
+},
+"E069E4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Survey Mania"
+},
+"E069F4": {
+"c": 16,
+"r": 3,
+"t": "Wagon probe +2\nRaises exploring power by 2."
+},
+"E06A28": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Compass"
+},
+"E06A38": {
+"c": 16,
+"r": 3,
+"t": "Wagon probe +3\nRaises exploring power by 3."
+},
+"E06A6C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Star Chart"
+},
+"E06A7C": {
+"c": 16,
+"r": 3,
+"t": "Wagon probe +4\nRaises exploring power by 4."
+},
+"E06AB0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Omni Sensor"
+},
+"E06AC0": {
+"c": 16,
+"r": 3,
+"t": "Wagon probe +5\nRaises exploring power by 5."
+},
+"E06AF4": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Light Cont."
+},
+"E06B04": {
+"c": 16,
+"r": 3,
+"t": "Wagon attachment\nNeeds power 2. Raises load by 8."
+},
+"E06B38": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Large Cont."
+},
+"E06B48": {
+"c": 16,
+"r": 3,
+"t": "Wagon attachment\nNeeds power 4. Each raises load by 16."
+},
+"E06B84": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Drive Cont."
+},
+"E06B94": {
+"c": 16,
+"r": 3,
+"t": "Wagon attachment\nNeeds power 1. One horse can pull it."
+},
+"E06BD0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Evolve Fire"
+},
+"E06BE0": {
+"c": 16,
+"r": 3,
+"t": "A kind of light of knowledge, it seems. Spurs slow growth and changes class."
+},
+"E06C24": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Devolve Fire"
+},
+"E06C34": {
+"c": 16,
+"r": 3,
+"t": "Use this and your growth falls back by one stage."
+},
+"E06C74": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Kyappo"
+},
+"E06C84": {
+"c": 16,
+"r": 3,
+"t": "A magic item said to make you smarter. Often it doesn't work, it seems."
+},
+"E06CC0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Brain Ramen"
+},
+"E06CD0": {
+"c": 16,
+"r": 3,
+"t": "A teaching tool born of a novel idea. Its effect is unknown."
+},
+"E06D00": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Sleepin'"
+},
+"E06D10": {
+"c": 16,
+"r": 3,
+"t": "It seems you get smarter while you sleep."
+},
+"E06D34": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Comb"
+},
+"E06D44": {
+"c": 16,
+"r": 3,
+"t": "A comb to keep you looking neat. Brush with care."
+},
+"E06D80": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Ring"
+},
+"E06D90": {
+"c": 16,
+"r": 3,
+"t": "A ring that makes people wonder if it was a present from someone."
+},
+"E06DC0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Ribbon"
+},
+"E06DD0": {
+"c": 16,
+"r": 3,
+"t": "A cute little ribbon. It might raise your charm."
+},
+"E06E0C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Green Mold"
+},
+"E06E1C": {
+"c": 16,
+"r": 3,
+"t": "Mold grows on your skin, to breathe and to block the sun. No more baths."
+},
+"E06E54": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Pottery"
+},
+"E06E64": {
+"c": 16,
+"r": 3,
+"t": "Vessels made of fired clay. Sell them at the bazaar of Benchmark 3."
+},
+"E06EA0": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Caterpillar"
+},
+"E06EB0": {
+"c": 16,
+"r": 3,
+"t": "The larva of something or other you find lying around. Squishy."
+},
+"E06EDC": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Green Pepper"
+},
+"E06EEC": {
+"c": 16,
+"r": 3,
+"t": "Heat it and the smell fades. It goes well with oil, so it's good stir-fried."
+},
+"E06F2C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Celery"
+},
+"E06F3C": {
+"c": 16,
+"r": 3,
+"t": "Lots of iron, B1 and B2. The white part has far fewer nutrients."
+},
+"E06F7C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Carrot"
+},
+"E06F8C": {
+"c": 16,
+"r": 3,
+"t": "Carrots are sweetest and most nutritious from November to December."
+},
+"E06FC8": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Soft Noodles"
+},
+"E06FD8": {
+"c": 16,
+"r": 3,
+"t": "Boiled noodles, packaged. Tasty."
+},
+"E07004": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Men's Briefs"
+},
+"E07014": {
+"c": 16,
+"r": 1,
+"t": "Briefs for a cool guy."
+},
+"E0702C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Money"
+},
+"E0703C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Food"
+},
+"E0704C": {
+"c": 6,
+"pad": 6,
+"r": 1,
+"t": "Fuel"
+},
+"E0705C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Heal"
+},
+"E07070": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Counter"
+},
+"E07084": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shield"
+},
+"E07098": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cheer"
+},
+"E070AC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Vanish"
+},
+"E070C0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sonic"
+},
+"E070D4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fireball"
+},
+"E070E8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Lightning"
+},
+"E070FC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ice Breath"
+},
+"E07110": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Power Bolt"
+},
+"E07124": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Class Down"
+},
+"E07138": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Charge"
+},
+"E0714C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Copy"
+},
+"E07160": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Class Up"
+},
+"E07174": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Convert"
+},
+"E07188": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rain Prayer"
+},
+"E0719C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Wind"
+},
+"E071B0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dark Shroud"
+},
+"E071C4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Snow"
+},
+"E071D8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Storm"
+},
+"E071EC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Critical"
+},
+"E07200": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Capture"
+},
+"E07214": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Neutralize"
+},
+"E07228": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Drain"
+},
+"E0723C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Lock"
+},
+"E07250": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dimension Quake"
+},
+"E07264": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ball Plasma"
+},
+"E07278": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Energy Bolt"
+},
+"E0728C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Chill Branch"
+},
+"E072A0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Blue Light"
+},
+"E072B4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Great Whirlwind"
+},
+"E072C8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Storm Fire"
+},
+"E072DC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Stardust Stream"
+},
+"E072F0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bird Call"
+},
+"E07304": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Valkyrie Wing"
+},
+"E07318": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Summon"
+},
+"E0732C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sacrifice"
+},
+"E07340": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ultra Dark Finish"
+},
+"E07354": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rain Hiding"
+},
+"E07368": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Wind Sewing"
+},
+"E0737C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cloak of Dark"
+},
+"E07390": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Snow Hiding"
+},
+"E073A4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fairy Dance"
+},
+"E073CC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Amsha Form"
+},
+"E073E0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Wyvern Form"
+},
+"E073F4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Splish Splash"
+},
+"E07408": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "La La La"
+},
+"E0741C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Salamander Form"
+},
+"E07430": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Royal Form"
+},
+"E07444": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Snapweed Form"
+},
+"E07458": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Nirvana"
+},
+"E0746C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Clad in Light"
+},
+"E07480": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Skeleton"
+},
+"E07494": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Call Fox"
+},
+"E074A8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Call Goat"
+},
+"E074BC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Call Varuna"
+},
+"E074D0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Call Aryaman"
+},
+"E074E4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Call Chicken"
+},
+"E074F8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Blue Varuna"
+},
+"E0750C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "White Varuna"
+},
+"E07520": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Call Hawk"
+},
+"E07534": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Frog Form"
+},
+"E07548": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Flip Flop"
+},
+"E0755C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Back Hook"
+},
+"E07570": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cloak of Cloud"
+},
+"E07584": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Halberd Thrust"
+},
+"E07598": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fire God Trance"
+},
+"E075AC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Menace Dance"
+},
+"E075C0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "God Menace Dance"
+},
+"E075D4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cry"
+},
+"E075E8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Hunting"
+},
+"E075FC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Hawk Drop"
+},
+"E07610": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Counter Ripple"
+},
+"E07624": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Alpha Vulcan"
+},
+"E07638": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Kindling Art"
+},
+"E0764C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Leg Sweep"
+},
+"E07660": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Arrow of Light"
+},
+"E07674": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rain of Fire"
+},
+"E07688": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Reeling Kick"
+},
+"E0769C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sacred Hawk"
+},
+"E076B0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Neck Throw"
+},
+"E076C4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Spin Throw"
+},
+"E076D8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Back Throw"
+},
+"E076EC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Body Blow"
+},
+"E07700": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Squirm Shot"
+},
+"E07714": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Squirm Shot +"
+},
+"E07728": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Twirly Bang"
+},
+"E0773C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mega Twirly Bang"
+},
+"E07750": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Asura Fire"
+},
+"E07764": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Flower Circle"
+},
+"E07778": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sand Bath"
+},
+"E0778C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Jump Kick"
+},
+"E077A0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bubble Bubble"
+},
+"E077B4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mega Tad Rocket"
+},
+"E077C8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Chew and Spit"
+},
+"E077DC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mouth Beam"
+},
+"E077F0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Chick Beam"
+},
+"E07804": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Snakehead Crush"
+},
+"E07818": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Alpha Shot"
+},
+"E0782C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Alpha Shot +"
+},
+"E07840": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ribbit"
+},
+"E07854": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Hop"
+},
+"E07868": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Beta Vulcan"
+},
+"E0787C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Beta Vulcan +"
+},
+"E07890": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Breath"
+},
+"E078A4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Down Breath"
+},
+"E078B8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dragon Breath"
+},
+"E078CC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Lizard Fire"
+},
+"E078E0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Possess"
+},
+"E078F4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Suck Up"
+},
+"E07908": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Stun Leave"
+},
+"E0791C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Reeling Throw"
+},
+"E07930": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Male Menace"
+},
+"E07944": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Four-Arm Grab"
+},
+"E07958": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Eight-Arm Throw"
+},
+"E0796C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Zap Zap"
+},
+"E07980": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Light of Heaven"
+},
+"E07994": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Back Blow"
+},
+"E079A8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Thread Art"
+},
+"E079BC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rolling Throw"
+},
+"E079D0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "V-Web"
+},
+"E079E4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "White Light"
+},
+"E079F8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Wings of Light"
+},
+"E07A0C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Laser Pulse"
+},
+"E07A20": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Satellite"
+},
+"E07A34": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "High Attack"
+},
+"E07A48": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Low Attack"
+},
+"E07A5C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Weapon LV1"
+},
+"E07A70": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Weapon LV2"
+},
+"E07A84": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Weapon LV3"
+},
+"E07A98": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Weapon LV4"
+},
+"E07AAC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Weapon LV5"
+},
+"E07AC0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cooking LV1"
+},
+"E07AD4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cooking LV2"
+},
+"E07AE8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cooking LV3"
+},
+"E07AFC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cooking LV4"
+},
+"E07B10": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Cooking LV5"
+},
+"E07B24": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shaman LV1"
+},
+"E07B38": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shaman LV2"
+},
+"E07B4C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shaman LV3"
+},
+"E07B60": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shaman LV4"
+},
+"E07B74": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shaman LV5"
+},
+"E07B88": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Livestock LV1"
+},
+"E07B9C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Livestock LV2"
+},
+"E07BB0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Livestock LV3"
+},
+"E07BC4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Livestock LV4"
+},
+"E07BD8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Livestock LV5"
+},
+"E07BEC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Clothing LV1"
+},
+"E07C00": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Clothing LV2"
+},
+"E07C14": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Clothing LV3"
+},
+"E07C28": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Clothing LV4"
+},
+"E07C3C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Clothing LV5"
+},
+"E07C50": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fighter"
+},
+"E07C64": {
+"c": 16,
+"r": 3,
+"t": "Fighter\nA charioteer who races over the steppe, strong in battle."
+},
+"E07CA0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Warrior"
+},
+"E07CB4": {
+"c": 16,
+"r": 3,
+"t": "Warrior\nThe fighter's next rank. Good at slipping into the dark."
+},
+"E07CF4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Warlock"
+},
+"E07D08": {
+"c": 16,
+"r": 3,
+"t": "Warlock\nThe highest rank of fighter. Clad in light."
+},
+"E07D38": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fox"
+},
+"E07D4C": {
+"c": 16,
+"r": 3,
+"t": "Fox\nA fox that hunts the mice of the steppe. It can change shape."
+},
+"E07D8C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mystic"
+},
+"E07DA0": {
+"c": 16,
+"r": 3,
+"t": "Mystic\nThe shaman's higher class. Able to summon skeletons."
+},
+"E07DE0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Purohita"
+},
+"E07DF4": {
+"c": 16,
+"r": 3,
+"t": "Purohita\nThe mystic's higher class. Has powerful special moves."
+},
+"E07E30": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Nomad"
+},
+"E07E44": {
+"c": 16,
+"r": 3,
+"t": "Nomad\nDweller of the steppe. Reads stars and land, and explores well."
+},
+"E07E88": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Phoenix"
+},
+"E07E9C": {
+"c": 16,
+"r": 3,
+"t": "Phoenix\nA bird that commands fire. Undying, as legend has it."
+},
+"E07ED8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Seer"
+},
+"E07EEC": {
+"c": 16,
+"r": 3,
+"t": "Seer\nChief of the nomads. One who understands the laws of nature."
+},
+"E07F28": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Skeleton"
+},
+"E07F3C": {
+"c": 16,
+"r": 3,
+"t": "Skeleton\nThe corpse of a warrior, moved by the power of magic."
+},
+"E07F70": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bhaga"
+},
+"E07F84": {
+"c": 16,
+"r": 3,
+"t": "Bhaga\nStatue of a warrior. It repairs itself and breeds."
+},
+"E07FBC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Young Aryaman"
+},
+"E07FD0": {
+"c": 16,
+"r": 3,
+"t": "Young Aryaman\nA big lizard with magic power. It teases adventurers."
+},
+"E08010": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mitra"
+},
+"E08024": {
+"c": 16,
+"r": 3,
+"t": "Mitra\nA goat that walks upright. Said to be a messenger of the god."
+},
+"E08060": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shaman"
+},
+"E08074": {
+"c": 16,
+"r": 3,
+"t": "Shaman\nIn charge of rites. Bargaining in towns goes well."
+},
+"E080B4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Chicken"
+},
+"E080C8": {
+"c": 16,
+"r": 3,
+"t": "Chicken\nA ground bird that doesn't fly. It loves sand baths."
+},
+"E080F8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tadpole"
+},
+"E0810C": {
+"c": 16,
+"r": 3,
+"t": "Tadpole\nA tadpole that moves around in the damp forest."
+},
+"E08144": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Snapweed"
+},
+"E08158": {
+"c": 16,
+"r": 3,
+"t": "Snapweed\nIt looks like a plant but it's an animal, and it bites people too."
+},
+"E08198": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Snapbird"
+},
+"E081AC": {
+"c": 16,
+"r": 3,
+"t": "Snapbird\nThe young of the Amsha. It loves mischief and uses magic."
+},
+"E081E8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Amsha"
+},
+"E081FC": {
+"c": 16,
+"r": 3,
+"t": "Amsha\nDescendant of the ancient dragons. Half machine, it fires bullets."
+},
+"E08234": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Frog"
+},
+"E08248": {
+"c": 16,
+"r": 3,
+"t": "Frog\nA frog of the forest. It loves the rain."
+},
+"E08278": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Aryaman"
+},
+"E0828C": {
+"c": 16,
+"r": 3,
+"t": "Aryaman\nA dragon in human form. It attacks with magic fireballs."
+},
+"E082C8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Wyvern"
+},
+"E082DC": {
+"c": 16,
+"r": 3,
+"t": "Wyvern\nA lizard with wings. Beware, it breathes fire."
+},
+"E08314": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dragon"
+},
+"E08328": {
+"c": 16,
+"r": 3,
+"t": "Dragon\nA dragon with six legs. In some climates it takes a higher form."
+},
+"E08368": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ooze"
+},
+"E0837C": {
+"c": 16,
+"r": 3,
+"t": "Ooze\nA mud bug. It appears along shaft wells dug in the ground."
+},
+"E083BC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Beastmaster"
+},
+"E083D0": {
+"c": 16,
+"r": 3,
+"t": "Beastmaster\nA tamer of beasts. Able to summon Oozes."
+},
+"E08408": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Black Goat"
+},
+"E0841C": {
+"c": 16,
+"r": 3,
+"t": "Goat\nA goat of the highlands. Fierce by nature, it attacks even humans."
+},
+"E08458": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sand Octopus"
+},
+"E0846C": {
+"c": 16,
+"r": 3,
+"t": "Octopus\nAn adult Ooze. It crawls out to attack people and livestock."
+},
+"E084AC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Boo-boo"
+},
+"E084C0": {
+"c": 16,
+"r": 3,
+"t": "Boo-boo\nThe young of the Daksha. It stands quietly in the snow."
+},
+"E08500": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rudra"
+},
+"E08514": {
+"c": 16,
+"r": 3,
+"t": "Rudra\nSaid to be the storm god in the flesh. It nests in holes in the sand."
+},
+"E08558": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Daksha"
+},
+"E0856C": {
+"c": 16,
+"r": 3,
+"t": "Daksha\nA spider-like dragon. It lives by hunting deer in the snow."
+},
+"E085B0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Nirvana"
+},
+"E085C4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Varuna"
+},
+"E085D8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Red Ooze"
+},
+"E085EC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Blue Ooze"
+},
+"E08600": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Yellow Ooze"
+},
+"E08614": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gold Ooze"
+},
+"E08628": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Black Ooze"
+},
+"E0863C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Salamander"
+},
+"E08650": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Royal Dragon"
+},
+"E08664": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Garcia Frog"
+},
+"E08678": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Snow Toad"
+},
+"E0868C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Blue Varuna"
+},
+"E086A0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Steel Varuna"
+},
+"E086B4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sahasrara"
+},
+"E086C8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Hawk"
+},
+"E086DC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Divine Rudra"
+},
+"E086F0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Divine Aryaman"
+},
+"E08704": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Divine Bhaga"
+},
+"E08718": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Divine Amsha"
+},
+"E0872C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Divine Varuna"
+},
+"E08740": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Divine Mitra"
+},
+"E08754": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Divine Daksha"
+},
+"E08768": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shasha"
+},
+"E0877C": {
+"c": 16,
+"r": 3,
+"t": "Seeks a secret treasure said to open the road from the twilight world to the \"ancient homeland.\""
+},
+"E087BC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Polly Mah"
+},
+"E087D0": {
+"c": 16,
+"r": 3,
+"t": "A woman of the steppe people. She was living half as a farmer when Shasha called her."
+},
+"E0880C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dios"
+},
+"E08820": {
+"c": 16,
+"r": 3,
+"t": "Polly's little brother. To him, his sister is like a mother."
+},
+"E08860": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Chatran"
+},
+"E08874": {
+"c": 16,
+"r": 3,
+"t": "Son of the priest of Kimpurusha. Well brought up, he doesn't know much of the world."
+},
+"E088B4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Durvasa"
+},
+"E088C8": {
+"c": 16,
+"r": 3,
+"t": "The chaperon. Busier studying ruins and plants than looking after Chatran."
+},
+"E0890C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Hayagriva"
+},
+"E08920": {
+"c": 16,
+"r": 3,
+"t": "A former bandit chief. Moved more by weapons and treasure than by his duty as a guard."
+},
+"E08960": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Kshathra"
+},
+"E08974": {
+"c": 16,
+"r": 3,
+"t": "Follows the trail of the master who showed him his path. Well versed in history."
+},
+"E089B0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rodasi"
+},
+"E089C4": {
+"c": 16,
+"r": 3,
+"t": "She helps Kshathra in his search for knowledge. A believer in Mitra."
+},
+"E089F8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Akvan"
+},
+"E08A0C": {
+"c": 16,
+"r": 3,
+"t": "His goal for now is to hunt the ancient dragons, symbols of the \"six Ancient Gods.\""
+},
+"E08A4C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shinpao"
+},
+"E08A60": {
+"c": 16,
+"r": 3,
+"t": "Seeks the gems traded in the age of the gods. Knows the stars, climate and land well."
+},
+"E08AA0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Armaiti"
+},
+"E08AB4": {
+"c": 16,
+"r": 3,
+"t": "She runs a clothing trade. Her hobby is collecting antiques."
+},
+"E08AF4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Haurvatat"
+},
+"E08B08": {
+"c": 16,
+"r": 3,
+"t": "The second of three sisters. She loves bows and horses, and hunting on the move."
+},
+"E08B4C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ameretat"
+},
+"E08B60": {
+"c": 16,
+"r": 3,
+"t": "She looks after her sisters, who are hopeless at everyday chores. She likes pots."
+},
+"E08B9C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ribhus"
+},
+"E08BB0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fina"
+},
+"E08BC4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Akasha"
+},
+"E08BD8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mutras"
+},
+"E08BEC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Entomasha"
+},
+"E08C00": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gwendiron"
+},
+"E08C14": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Kala"
+},
+"E08C28": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dora"
+},
+"E08C64": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Thief"
+},
+"E08C78": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rustler"
+},
+"E08C8C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Crooked Trader"
+},
+"E08CA0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Nomads"
+},
+"E08CB4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Noble Person"
+},
+"E08CC8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ilavrita"
+},
+"E08CDC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Lake Arnoda"
+},
+"E08CF0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bhadrashva"
+},
+"E08D04": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ramyaka Fork"
+},
+"E08D18": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mahabhadra"
+},
+"E08D2C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Kimpurusha"
+},
+"E08D40": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mount Kailasa"
+},
+"E08D54": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fort Manasa"
+},
+"E08D68": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ketumala"
+},
+"E08D7C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ashitoda Castle"
+},
+"E08D90": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shveta"
+},
+"E08DA4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mt. Hiranmaya"
+},
+"E08DB8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ramyaka Junction"
+},
+"E08DCC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shalmali"
+},
+"E08DE0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Kusha Junction"
+},
+"E08DF4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Pushkara"
+},
+"E08E08": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Krauncha"
+},
+"E08E1C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sheka"
+},
+"E08E30": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Olive Forest"
+},
+"E08E44": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Seashore"
+},
+"E08E58": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Phantom Town"
+},
+"E08E6C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fort Plaksha"
+},
+"E08E80": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Vitala"
+},
+"E08E94": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Nitala"
+},
+"E08EA8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sutala"
+},
+"E08EBC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Patala"
+},
+"E08ED0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Atala"
+},
+"E08EE4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gabhastimat"
+},
+"E08EF8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dark Forest"
+},
+"E08F0C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gorge"
+},
+"E08F20": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Earthrun River"
+},
+"E08F34": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Wandering Hill"
+},
+"E08F48": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bharata Junction"
+},
+"E08F5C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mahatala"
+},
+"E08F70": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Kasheru"
+},
+"E08F84": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dragon's Pool"
+},
+"E08F98": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Varuna Bridge"
+},
+"E08FAC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tamraparna"
+},
+"E08FC0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Aranyani"
+},
+"E08FD4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bird Village"
+},
+"E08FE8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fruit City"
+},
+"E08FFC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Land of Hari"
+},
+"E09010": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Serpent Barrier"
+},
+"E09024": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fort Saumya"
+},
+"E09038": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "City of Naga"
+},
+"E0904C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Kreta Mine"
+},
+"E09060": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gandharva"
+},
+"E09074": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Varuna Mine"
+},
+"E09088": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Abyss Cliffs"
+},
+"E0909C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Serpent's Horn"
+},
+"E090B0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Dragon's Claw"
+},
+"E090C4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Vritra's Back"
+},
+"E090D8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Desert of Death"
+},
+"E090EC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tapo"
+},
+"E09100": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mahar"
+},
+"E09114": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Satya"
+},
+"E09128": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Navagraha"
+},
+"E0913C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Whitening Town"
+},
+"E09150": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Uttarakhand"
+},
+"E09164": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gate of Haze"
+},
+"E09178": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gate of the Gods"
+},
+"E0918C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gate of Heaven"
+},
+"E091A0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bhur"
+},
+"E091B4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bhuvar"
+},
+"E091C8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Svar"
+},
+"E091DC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Training Start"
+},
+"E091F0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Benchmark 1"
+},
+"E09204": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Benchmark 2"
+},
+"E09218": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Benchmark 3"
+},
+"E0922C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Benchmark 4"
+},
+"E09240": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Varuna's Disk"
+},
+"E09254": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Striped Rock"
+},
+"E09268": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sunken Ruins"
+},
+"E0927C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Old Mine"
+},
+"E09290": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Red Stratum"
+},
+"E092A4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Old House Ruins"
+},
+"E092B8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tapestry"
+},
+"E092CC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "World Map"
+},
+"E092E0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Himalaya"
+},
+"E092F4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Silk Country"
+},
+"E09308": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Coral"
+},
+"E0931C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Giant's Ship"
+},
+"E09330": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Gods' Weapon"
+},
+"E09344": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Village of Myth"
+},
+"E09358": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Melted City"
+},
+"E0936C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Black Stone"
+},
+"E09380": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ghost Ship"
+},
+"E09394": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Glacier Traces"
+},
+"E093A8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Spring"
+},
+"E093BC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mummy"
+},
+"E093D0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Old Document"
+},
+"E093E4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Halo Stone"
+},
+"E093F8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Almanac Stone"
+},
+"E0940C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mine Cave"
+},
+"E09420": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Anthill"
+},
+"E09434": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Star Almanac"
+},
+"E09448": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Holy Almanac"
+},
+"E0945C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Signpost"
+},
+"E09470": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Local Wind"
+},
+"E09484": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Silver"
+},
+"E09498": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Lotus Field"
+},
+"E094AC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Divine Rite"
+},
+"E094C0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fire God Tablet"
+},
+"E094D4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "White Cliffs"
+},
+"E094E8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tellers' Village"
+},
+"E094FC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Message Bearers"
+},
+"E09510": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Moon Disk"
+},
+"E09524": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Aditya Statue"
+},
+"E09538": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bodhi Tree"
+},
+"E0954C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Peacock"
+},
+"E09560": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Small Temple"
+},
+"E09574": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Book of Prophecy"
+},
+"E09588": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "House of Ice"
+},
+"E0959C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Moon Almanac"
+},
+"E095B0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Light Tablet"
+},
+"E095C4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Flower Field"
+},
+"E095D8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Aditya Stone"
+},
+"E095EC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Migration Traces"
+},
+"E09600": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Asura Pillar"
+},
+"E09614": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Whitegold Village"
+},
+"E09628": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tree of Life Rock"
+},
+"E0963C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tree of Life Faith"
+},
+"E09650": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Heaven Stone"
+},
+"E09664": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Altar of Light"
+},
+"E09678": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Asura Stone"
+},
+"E0968C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tree Stump"
+},
+"E096A0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Varuna's Pillar"
+},
+"E096B4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Guide Elder"
+},
+"E096C8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Saptarshi"
+},
+"E096DC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sky Curtain"
+},
+"E096F0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Training Point"
+},
+"E09704": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rock Salt Site"
+},
+"E09718": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rudra Grounds"
+},
+"E0972C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Old Steppe Road"
+},
+"E09740": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Silkworm Grove"
+},
+"E09754": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shrine"
+},
+"E09768": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bandits' Den"
+},
+"E0977C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Turtle Colony"
+},
+"E09790": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fossil Coral"
+},
+"E097A4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Shell Colony"
+},
+"E097B8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Aryaman Grounds"
+},
+"E097CC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Salt Lake Pearls"
+},
+"E097E0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Drifters' Den"
+},
+"E097F4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Survey Point"
+},
+"E09808": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bhaga Grounds"
+},
+"E0981C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Silver Tunnel"
+},
+"E09830": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Crowd of Dead"
+},
+"E09844": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Scented Wood"
+},
+"E09858": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bird Village"
+},
+"E0986C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Drifters"
+},
+"E09880": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Yak Herders"
+},
+"E09894": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ayas Ore"
+},
+"E098A8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Vritra's Child"
+},
+"E098BC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Deer Grounds"
+},
+"E098D0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Mitra-Varuna"
+},
+"E098E4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Herd of Horses"
+},
+"E098F8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Light Messenger"
+},
+"E0990C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Combat Training"
+},
+"E09920": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Pack of Demons"
+},
+"E09934": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fearsome Beast"
+},
+"E09948": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bandit Gang"
+},
+"E0995C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sand Octopus"
+},
+"E09970": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Rudra Herd"
+},
+"E09984": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Wild Goats"
+},
+"E09998": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Hill Bandits"
+},
+"E099AC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Stray Rudra"
+},
+"E099C0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Aryaman Lizard"
+},
+"E099D4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Sea Aryaman"
+},
+"E099E8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Ex-Pirates"
+},
+"E099FC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Stray Aryaman"
+},
+"E09A10": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Death Warriors"
+},
+"E09A24": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fox Pack"
+},
+"E09A38": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Soldiers"
+},
+"E09A4C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Crawling Bugs"
+},
+"E09A60": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bloodsuckers"
+},
+"E09A74": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Tadpole Swarm"
+},
+"E09A88": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Frog Swarm"
+},
+"E09A9C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Man-Eater Plant"
+},
+"E09AB0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Giant Chicks"
+},
+"E09AC4": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Stray Amsha"
+},
+"E09AD8": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Outlaws"
+},
+"E09AEC": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Chicken Flock"
+},
+"E09B00": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Fire Incarnate"
+},
+"E09B14": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Flying Lizards"
+},
+"E09B28": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Black Bugs"
+},
+"E09B3C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Raider Caravan"
+},
+"E09B50": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Stray Daksha"
+},
+"E09B64": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Bearer of Fate"
+},
+"E09B78": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "The Hinderers"
+},
+"E09B8C": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "The Testers"
+},
+"E09BA0": {
+"c": 8,
+"pad": 8,
+"r": 1,
+"t": "Aditya"
+},
+"E09BB4": "Attack ",
+"E09BC0": " down",
+"E09BD0": " up",
+"E09BE0": {
+"c": 8,
+"r": 2,
+"t": "Attack will\nnot change"
+},
+"E09C00": {
+"c": 8,
+"r": 1,
+"t": "Can't be used"
+},
+"E09C10": "Defense ",
+"E09C1C": {
+"c": 8,
+"r": 2,
+"t": "Defense will\nnot change"
+},
+"E09C3C": {
+"c": 8,
+"r": 2,
+"t": "\nequipped"
+},
+"E09C4C": "learned",
+"E09C5C": {
+"c": 8,
+"r": 2,
+"t": " skill\nlearned"
+},
+"E09C74": {
+"c": 8,
+"r": 2,
+"t": " skill\nwent up"
+},
+"E09C8C": "Might up",
+"E09C9C": "Wits up",
+"E09CAC": "Charm up",
+"E09CBC": {
+"c": 8,
+"r": 2,
+"t": "Forgot learned\nskills"
+},
+"E09CDC": "class up!",
+"E09CE8": {
+"c": 6,
+"r": 1,
+"t": "class down"
+},
+"E09CF4": {
+"c": 8,
+"r": 2,
+"t": "\nobtained"
+},
+"E09D04": {
+"c": 8,
+"r": 2,
+"t": "\nboarded"
+},
+"E09D14": {
+"c": 8,
+"r": 2,
+"t": "\nequipped"
+},
+"E09D20": {
+"c": 9,
+"r": 1,
+"t": "Too little power"
+},
+"E09D34": {
+"c": 16,
+"r": 2,
+"t": "To grow, this town still needs\ntrade worth "
+},
+"E09D60": {
+"c": 12,
+"r": 1,
+"t": " more gold coins."
+},
+"E09D78": {
+"c": 11,
+"r": 1,
+"t": " is for sale. Buy some!"
+},
+"E09D90": {
+"c": 16,
+"r": 2,
+"t": ": buy some\nand sell it for us at the bazaar."
+},
+"E09DBC": {
+"c": 16,
+"r": 2,
+"t": "Then you can get the craftsmen's\n"
+},
+"E09DE0": {
+"c": 8,
+"r": 1,
+"t": " for yourself."
+},
+"E09DF4": {
+"c": 16,
+"r": 2,
+"t": "This town has grown enough now."
+},
+"E09E10": "found!",
+"E09E34": "ahead!",
+"E09E40": {
+"c": 8,
+"r": 1,
+"t": "The caravan of "
+},
+"E09E4C": {
+"c": 10,
+"r": 1,
+"t": " was in their hands."
+},
+"E09E5C": {
+"c": 10,
+"r": 1,
+"t": " is where they went."
+},
+"E09E70": {
+"c": 16,
+"r": 2,
+"t": "\nis no longer in this area."
+},
+"E0B640": {
+"raw": "ＯＡＳＩＳ　　"
+},
+"E0B768": {
+"raw": "ＯＡＳＩＳ　ＲＤ１"
+},
+"E0B77C": {
+"raw": "ＯＡＳＩＳ　ＲＤ２"
+},
+"E0B790": {
+"raw": "ＯＡＳＩＳ　ＲＤ３"
+},
+"E0B7A4": {
+"raw": "ＯＡＳＩＳ　ＲＤ４"
+},
+"E0B7B8": {
+"raw": "ＯＡＳＩＳ　ＲＤ５"
+},
+"E103F80": "Name",
+"E103FD8": {
+"c": 4,
+"r": 1,
+"t": "Fight"
+},
+"E103FE0": {
+"c": 4,
+"r": 1,
+"t": "Escape"
+},
+"E104004": "Price: ",
+"E10400C": {
+"c": 3,
+"r": 1,
+"t": "Fame "
+},
+"E104014": " up",
+"E10401C": {
+"c": 2,
+"pad": 2,
+"r": 1,
+"t": ")"
+},
+"E10402C": {
+"c": 4,
+"r": 1,
+"t": "Present"
+},
+"E104034": {
+"c": 4,
+"r": 1,
+"t": "Barter"
+},
+"E10403C": {
+"c": 4,
+"r": 1,
+"t": "Battle"
+},
+"E104058": {
+"c": 4,
+"pad": 4,
+"r": 1,
+"t": "Attack"
+},
+"E104060": {
+"c": 4,
+"pad": 4,
+"r": 1,
+"t": "Defend"
+},
+"E104068": {
+"c": 4,
+"pad": 4,
+"r": 1,
+"t": "Special"
+},
+"E104070": {
+"c": 4,
+"pad": 4,
+"r": 1,
+"t": "Retreat"
+},
+"E104098": {
+"c": 4,
+"r": 1,
+"t": " lost"
+},
+"E1040C0": {
+"c": 3,
+"r": 1,
+"t": "Use"
+},
+"E1040C8": "Drop",
+"E1040E0": {
+"c": 4,
+"r": 1,
+"t": "Replace"
+},
+"E1040EC": "On",
+"E1040F4": "Off",
+"E104148": "Food",
+"E104150": "Fuel",
+"E104158": "Atk",
+"E104160": "Find",
+"E104168": "Load",
+"E104170": "Fame",
+"E104178": "Gold",
+"E104190": "LV",
+"E1041A4": {
+"c": 3,
+"r": 1,
+"t": "Money"
+},
+"E1041AC": "Food",
+"E1041B4": "Fuel",
+"E104458": {
+"c": 4,
+"r": 1,
+"t": "Weapon"
+},
+"E104460": {
+"c": 4,
+"r": 1,
+"t": "Cooking"
+},
+"E104468": {
+"c": 4,
+"r": 1,
+"t": "Shaman"
+},
+"E104470": {
+"c": 4,
+"r": 1,
+"t": "Animals"
+},
+"E104478": {
+"c": 4,
+"r": 1,
+"t": "Clothes"
+},
+"E104480": "& ",
+"E1044BC": {
+"c": 2,
+"r": 2,
+"t": ":\n"
+}
+}

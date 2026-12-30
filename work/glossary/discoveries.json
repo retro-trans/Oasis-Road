@@ -1,0 +1,607 @@
+[
+ {
+  "id": "E09240",
+  "jp": "ヴァルナの円盤",
+  "en": "Varuna's Disk"
+ },
+ {
+  "id": "E09254",
+  "jp": "しましま岩",
+  "en": "Striped Rock"
+ },
+ {
+  "id": "E09268",
+  "jp": "水中遺跡",
+  "en": "Sunken Ruins"
+ },
+ {
+  "id": "E0927C",
+  "jp": "鉱山跡",
+  "en": "Old Mine"
+ },
+ {
+  "id": "E09290",
+  "jp": "赤い地層",
+  "en": "Red Stratum"
+ },
+ {
+  "id": "E092A4",
+  "jp": "古い民家の跡",
+  "en": "Old House Ruins"
+ },
+ {
+  "id": "E092B8",
+  "jp": "つづれおり",
+  "en": "Tapestry"
+ },
+ {
+  "id": "E092CC",
+  "jp": "世界図",
+  "en": "World Map"
+ },
+ {
+  "id": "E092E0",
+  "jp": "ヒマアラヤ",
+  "en": "Himalaya"
+ },
+ {
+  "id": "E092F4",
+  "jp": "絹の産地",
+  "en": "Silk Country"
+ },
+ {
+  "id": "E09308",
+  "jp": "珊瑚",
+  "en": "Coral"
+ },
+ {
+  "id": "E0931C",
+  "jp": "巨人の船",
+  "en": "Giant's Ship"
+ },
+ {
+  "id": "E09330",
+  "jp": "神の武器",
+  "en": "Gods' Weapon"
+ },
+ {
+  "id": "E09344",
+  "jp": "神話を伝える村",
+  "en": "Village of Myth"
+ },
+ {
+  "id": "E09358",
+  "jp": "溶けた都市",
+  "en": "Melted City"
+ },
+ {
+  "id": "E0936C",
+  "jp": "黒い石",
+  "en": "Black Stone"
+ },
+ {
+  "id": "E09380",
+  "jp": "幽霊船",
+  "en": "Ghost Ship"
+ },
+ {
+  "id": "E09394",
+  "jp": "氷河の跡",
+  "en": "Glacier Traces"
+ },
+ {
+  "id": "E093A8",
+  "jp": "泉",
+  "en": "Spring"
+ },
+ {
+  "id": "E093BC",
+  "jp": "ミイラ",
+  "en": "Mummy"
+ },
+ {
+  "id": "E093D0",
+  "jp": "古文書",
+  "en": "Old Document"
+ },
+ {
+  "id": "E093E4",
+  "jp": "光輪の石",
+  "en": "Halo Stone"
+ },
+ {
+  "id": "E093F8",
+  "jp": "星暦の石",
+  "en": "Almanac Stone"
+ },
+ {
+  "id": "E0940C",
+  "jp": "鉱山洞",
+  "en": "Mine Cave"
+ },
+ {
+  "id": "E09420",
+  "jp": "アリ塚",
+  "en": "Anthill"
+ },
+ {
+  "id": "E09434",
+  "jp": "星暦",
+  "en": "Star Almanac"
+ },
+ {
+  "id": "E09448",
+  "jp": "宗教暦",
+  "en": "Holy Almanac"
+ },
+ {
+  "id": "E0945C",
+  "jp": "道標",
+  "en": "Signpost"
+ },
+ {
+  "id": "E09470",
+  "jp": "局地風",
+  "en": "Local Wind"
+ },
+ {
+  "id": "E09484",
+  "jp": "銀",
+  "en": "Silver"
+ },
+ {
+  "id": "E09498",
+  "jp": "ハスの畑",
+  "en": "Lotus Field"
+ },
+ {
+  "id": "E094AC",
+  "jp": "神祭",
+  "en": "Divine Rite"
+ },
+ {
+  "id": "E094C0",
+  "jp": "火の神の石碑",
+  "en": "Fire God Tablet"
+ },
+ {
+  "id": "E094D4",
+  "jp": "白い崖",
+  "en": "White Cliffs"
+ },
+ {
+  "id": "E094E8",
+  "jp": "伝え手の村",
+  "en": "Tellers' Village"
+ },
+ {
+  "id": "E094FC",
+  "jp": "言づての民",
+  "en": "Message Bearers"
+ },
+ {
+  "id": "E09510",
+  "jp": "月の円盤",
+  "en": "Moon Disk"
+ },
+ {
+  "id": "E09524",
+  "jp": "アーディトヤ神像",
+  "en": "Aditya Statue"
+ },
+ {
+  "id": "E09538",
+  "jp": "菩提樹",
+  "en": "Bodhi Tree"
+ },
+ {
+  "id": "E0954C",
+  "jp": "孔雀",
+  "en": "Peacock"
+ },
+ {
+  "id": "E09560",
+  "jp": "小さな寺院",
+  "en": "Small Temple"
+ },
+ {
+  "id": "E09574",
+  "jp": "予言の書",
+  "en": "Book of Prophecy"
+ },
+ {
+  "id": "E09588",
+  "jp": "氷の家",
+  "en": "House of Ice"
+ },
+ {
+  "id": "E0959C",
+  "jp": "月の暦",
+  "en": "Moon Almanac"
+ },
+ {
+  "id": "E095B0",
+  "jp": "光の使者の石碑",
+  "en": "Light Tablet"
+ },
+ {
+  "id": "E095C4",
+  "jp": "お花畑",
+  "en": "Flower Field"
+ },
+ {
+  "id": "E095D8",
+  "jp": "アーディトヤの石",
+  "en": "Aditya Stone"
+ },
+ {
+  "id": "E095EC",
+  "jp": "移動の痕跡",
+  "en": "Migration Traces"
+ },
+ {
+  "id": "E09600",
+  "jp": "アスラの柱",
+  "en": "Asura Pillar"
+ },
+ {
+  "id": "E09614",
+  "jp": "白い金の村",
+  "en": "Whitegold Village"
+ },
+ {
+  "id": "E09628",
+  "jp": "生命の木の石",
+  "en": "Tree of Life Rock"
+ },
+ {
+  "id": "E0963C",
+  "jp": "生命の木の信奉",
+  "en": "Tree of Life Faith"
+ },
+ {
+  "id": "E09650",
+  "jp": "天界の石",
+  "en": "Heaven Stone"
+ },
+ {
+  "id": "E09664",
+  "jp": "光の使者の祭壇",
+  "en": "Altar of Light"
+ },
+ {
+  "id": "E09678",
+  "jp": "アスラの石",
+  "en": "Asura Stone"
+ },
+ {
+  "id": "E0968C",
+  "jp": "切り株",
+  "en": "Tree Stump"
+ },
+ {
+  "id": "E096A0",
+  "jp": "ヴァルナの円柱",
+  "en": "Varuna's Pillar"
+ },
+ {
+  "id": "E096B4",
+  "jp": "道標の老人",
+  "en": "Guide Elder"
+ },
+ {
+  "id": "E096C8",
+  "jp": "サプタルシ",
+  "en": "Saptarshi"
+ },
+ {
+  "id": "E096DC",
+  "jp": "天のカーテン",
+  "en": "Sky Curtain"
+ },
+ {
+  "id": "E096F0",
+  "jp": "演習用観測点",
+  "en": "Training Point"
+ },
+ {
+  "id": "E09704",
+  "jp": "岩塩の産地",
+  "en": "Rock Salt Site"
+ },
+ {
+  "id": "E09718",
+  "jp": "ルドラ狩り場",
+  "en": "Rudra Grounds"
+ },
+ {
+  "id": "E0972C",
+  "jp": "草原の古道",
+  "en": "Old Steppe Road"
+ },
+ {
+  "id": "E09740",
+  "jp": "野生の蚕の林",
+  "en": "Silkworm Grove"
+ },
+ {
+  "id": "E09754",
+  "jp": "ほこら",
+  "en": "Shrine"
+ },
+ {
+  "id": "E09768",
+  "jp": "盗賊のねぐら",
+  "en": "Bandits' Den"
+ },
+ {
+  "id": "E0977C",
+  "jp": "カメの群棲地",
+  "en": "Turtle Colony"
+ },
+ {
+  "id": "E09790",
+  "jp": "化石サンゴ",
+  "en": "Fossil Coral"
+ },
+ {
+  "id": "E097A4",
+  "jp": "紫貝の群棲地",
+  "en": "Shell Colony"
+ },
+ {
+  "id": "E097B8",
+  "jp": "アリマン狩り場",
+  "en": "Aryaman Grounds"
+ },
+ {
+  "id": "E097CC",
+  "jp": "塩湖の真珠",
+  "en": "Salt Lake Pearls"
+ },
+ {
+  "id": "E097E0",
+  "jp": "流れ者のねぐら",
+  "en": "Drifters' Den"
+ },
+ {
+  "id": "E097F4",
+  "jp": "探査ポイント",
+  "en": "Survey Point"
+ },
+ {
+  "id": "E09808",
+  "jp": "バガの狩り場",
+  "en": "Bhaga Grounds"
+ },
+ {
+  "id": "E0981C",
+  "jp": "銀の坑道",
+  "en": "Silver Tunnel"
+ },
+ {
+  "id": "E09830",
+  "jp": "死人の群れ",
+  "en": "Crowd of Dead"
+ },
+ {
+  "id": "E09844",
+  "jp": "香木",
+  "en": "Scented Wood"
+ },
+ {
+  "id": "E09858",
+  "jp": "鳥の村",
+  "en": "Bird Village"
+ },
+ {
+  "id": "E0986C",
+  "jp": "流れ者",
+  "en": "Drifters"
+ },
+ {
+  "id": "E09880",
+  "jp": "ヤクの牧人",
+  "en": "Yak Herders"
+ },
+ {
+  "id": "E09894",
+  "jp": "アヤス鉱石",
+  "en": "Ayas Ore"
+ },
+ {
+  "id": "E098A8",
+  "jp": "ヴリトラの子",
+  "en": "Vritra's Child"
+ },
+ {
+  "id": "E098BC",
+  "jp": "シカの狩り場",
+  "en": "Deer Grounds"
+ },
+ {
+  "id": "E098D0",
+  "jp": "ミトラ・ヴァルナ",
+  "en": "Mitra-Varuna"
+ },
+ {
+  "id": "E098E4",
+  "jp": "馬の群れ",
+  "en": "Herd of Horses"
+ },
+ {
+  "id": "E098F8",
+  "jp": "光の使者",
+  "en": "Light Messenger"
+ },
+ {
+  "id": "E0990C",
+  "jp": "戦闘演習点",
+  "en": "Combat Training"
+ },
+ {
+  "id": "E09920",
+  "jp": "魔物の群れ",
+  "en": "Pack of Demons"
+ },
+ {
+  "id": "E09934",
+  "jp": "恐ろしい獣",
+  "en": "Fearsome Beast"
+ },
+ {
+  "id": "E09948",
+  "jp": "盗賊の一群",
+  "en": "Bandit Gang"
+ },
+ {
+  "id": "E0995C",
+  "jp": "砂ダコ",
+  "en": "Sand Octopus"
+ },
+ {
+  "id": "E09970",
+  "jp": "ルドラの群れ",
+  "en": "Rudra Herd"
+ },
+ {
+  "id": "E09984",
+  "jp": "野生のヤギ",
+  "en": "Wild Goats"
+ },
+ {
+  "id": "E09998",
+  "jp": "山賊の群れ",
+  "en": "Hill Bandits"
+ },
+ {
+  "id": "E099AC",
+  "jp": "ながれルドラ",
+  "en": "Stray Rudra"
+ },
+ {
+  "id": "E099C0",
+  "jp": "アリマンリザード",
+  "en": "Aryaman Lizard"
+ },
+ {
+  "id": "E099D4",
+  "jp": "海獣アリマン",
+  "en": "Sea Aryaman"
+ },
+ {
+  "id": "E099E8",
+  "jp": "海賊くずれ",
+  "en": "Ex-Pirates"
+ },
+ {
+  "id": "E099FC",
+  "jp": "ながれアリマン",
+  "en": "Stray Aryaman"
+ },
+ {
+  "id": "E09A10",
+  "jp": "死の戦士",
+  "en": "Death Warriors"
+ },
+ {
+  "id": "E09A24",
+  "jp": "キツネの群れ",
+  "en": "Fox Pack"
+ },
+ {
+  "id": "E09A38",
+  "jp": "戦闘兵",
+  "en": "Soldiers"
+ },
+ {
+  "id": "E09A4C",
+  "jp": "這い回る虫",
+  "en": "Crawling Bugs"
+ },
+ {
+  "id": "E09A60",
+  "jp": "血を吸う虫",
+  "en": "Bloodsuckers"
+ },
+ {
+  "id": "E09A74",
+  "jp": "おたまの群れ",
+  "en": "Tadpole Swarm"
+ },
+ {
+  "id": "E09A88",
+  "jp": "かえるの群れ",
+  "en": "Frog Swarm"
+ },
+ {
+  "id": "E09A9C",
+  "jp": "人食い植物",
+  "en": "Man-Eater Plant"
+ },
+ {
+  "id": "E09AB0",
+  "jp": "巨大ヒナの群れ",
+  "en": "Giant Chicks"
+ },
+ {
+  "id": "E09AC4",
+  "jp": "ながれアンシャ",
+  "en": "Stray Amsha"
+ },
+ {
+  "id": "E09AD8",
+  "jp": "無法者",
+  "en": "Outlaws"
+ },
+ {
+  "id": "E09AEC",
+  "jp": "地鶏の群れ",
+  "en": "Chicken Flock"
+ },
+ {
+  "id": "E09B00",
+  "jp": "炎の化身",
+  "en": "Fire Incarnate"
+ },
+ {
+  "id": "E09B14",
+  "jp": "空飛ぶトカゲ",
+  "en": "Flying Lizards"
+ },
+ {
+  "id": "E09B28",
+  "jp": "黒い虫",
+  "en": "Black Bugs"
+ },
+ {
+  "id": "E09B3C",
+  "jp": "私掠商隊",
+  "en": "Raider Caravan"
+ },
+ {
+  "id": "E09B50",
+  "jp": "流れダクシャ",
+  "en": "Stray Daksha"
+ },
+ {
+  "id": "E09B64",
+  "jp": "運命を受ける者",
+  "en": "Bearer of Fate"
+ },
+ {
+  "id": "E09B78",
+  "jp": "はばむ者たち",
+  "en": "The Hinderers"
+ },
+ {
+  "id": "E09B8C",
+  "jp": "試す者たち",
+  "en": "The Testers"
+ },
+ {
+  "id": "E09BA0",
+  "jp": "アーディトヤ",
+  "en": "Aditya"
+ }
+]

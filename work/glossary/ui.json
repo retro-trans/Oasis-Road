@@ -1,0 +1,687 @@
+[
+ {
+  "id": "E00A68",
+  "jp": "オアシス１",
+  "en": "Oasis 1"
+ },
+ {
+  "id": "E00A74",
+  "jp": "オアシス２",
+  "en": "Oasis 2"
+ },
+ {
+  "id": "E00A80",
+  "jp": "オアシス３",
+  "en": "Oasis 3"
+ },
+ {
+  "id": "E00A8C",
+  "jp": "オアシス４",
+  "en": "Oasis 4"
+ },
+ {
+  "id": "E00A98",
+  "jp": "オアシス５",
+  "en": "Oasis 5"
+ },
+ {
+  "id": "E00B60",
+  "jp": "ロード中です",
+  "en": "Loading"
+ },
+ {
+  "id": "E00B70",
+  "jp": "チェック中です",
+  "en": "Checking"
+ },
+ {
+  "id": "E00B9C",
+  "jp": "プレイヤー１データ選択",
+  "en": "Player 1 Select data"
+ },
+ {
+  "id": "E00BB4",
+  "jp": "プレイヤー２データ選択",
+  "en": "Player 2 Select data"
+ },
+ {
+  "id": "E00C18",
+  "jp": "探索中・・・",
+  "en": "Searching..."
+ },
+ {
+  "id": "E00C28",
+  "jp": "探索失敗！",
+  "en": "Not found!"
+ },
+ {
+  "id": "E00C34",
+  "jp": "知力がＵＰした！",
+  "en": "Wits up!"
+ },
+ {
+  "id": "E011A4",
+  "jp": "店員",
+  "en": "Clerk"
+ },
+ {
+  "id": "E011C4",
+  "jp": "語りべ",
+  "en": "Storyteller"
+ },
+ {
+  "id": "E011D4",
+  "jp": "情報屋",
+  "en": "Informant"
+ },
+ {
+  "id": "E011E4",
+  "jp": "商会の長",
+  "en": "Guildmaster"
+ },
+ {
+  "id": "E011F4",
+  "jp": "地図の発表",
+  "en": "Present Map"
+ },
+ {
+  "id": "E01204",
+  "jp": "コレクションに　より（",
+  "en": "By collection ("
+ },
+ {
+  "id": "E0123C",
+  "jp": "交渉中・・・",
+  "en": "Bargaining..."
+ },
+ {
+  "id": "E0124C",
+  "jp": "魅力がＵＰした！",
+  "en": "Charm up!"
+ },
+ {
+  "id": "E01260",
+  "jp": "交渉失敗！",
+  "en": "Deal failed!"
+ },
+ {
+  "id": "E01274",
+  "jp": "交渉失敗！",
+  "en": "Deal failed!"
+ },
+ {
+  "id": "E01280",
+  "jp": "を奪われた",
+  "en": "stolen"
+ },
+ {
+  "id": "E0128C",
+  "jp": "交渉ＬＶ",
+  "en": "Barter LV"
+ },
+ {
+  "id": "E01298",
+  "jp": "バザー",
+  "en": "Bazaar"
+ },
+ {
+  "id": "E012A8",
+  "jp": "サライ",
+  "en": "Serai"
+ },
+ {
+  "id": "E012B8",
+  "jp": "展示台",
+  "en": "Stand"
+ },
+ {
+  "id": "E012C8",
+  "jp": "街の門",
+  "en": "Town Gate"
+ },
+ {
+  "id": "E012D8",
+  "jp": "街が発展しました",
+  "en": "The town grew!"
+ },
+ {
+  "id": "E012EC",
+  "jp": "地図を捨てる",
+  "en": "Discard map"
+ },
+ {
+  "id": "E01870",
+  "jp": "勝利しました",
+  "en": "You won!"
+ },
+ {
+  "id": "E01880",
+  "jp": "食料を奪われた",
+  "en": "Food stolen!"
+ },
+ {
+  "id": "E01AA4",
+  "jp": "アイテムを使う",
+  "en": "Use Item"
+ },
+ {
+  "id": "E01AC4",
+  "jp": "売り値：",
+  "en": "Sells for:"
+ },
+ {
+  "id": "E01B0C",
+  "jp": "誰に渡しますか？",
+  "en": "Give to whom?"
+ },
+ {
+  "id": "E01B20",
+  "jp": "移動先は？",
+  "en": "Move where?"
+ },
+ {
+  "id": "E01B50",
+  "jp": "誰を見ますか？",
+  "en": "View whom?"
+ },
+ {
+  "id": "E01B64",
+  "jp": "捨てました",
+  "en": "Discarded"
+ },
+ {
+  "id": "E01B70",
+  "jp": "削除しました",
+  "en": "Removed"
+ },
+ {
+  "id": "E01B80",
+  "jp": "移動しました",
+  "en": "Moved"
+ },
+ {
+  "id": "E01B90",
+  "jp": "ライブラリ　／",
+  "en": "Library /"
+ },
+ {
+  "id": "E01BA4",
+  "jp": "街の情報",
+  "en": "Towns"
+ },
+ {
+  "id": "E01BB4",
+  "jp": "遺跡の情報",
+  "en": "Ruins"
+ },
+ {
+  "id": "E01BC4",
+  "jp": "パーティの情報",
+  "en": "Party"
+ },
+ {
+  "id": "E01BE4",
+  "jp": "コレクション",
+  "en": "Collection"
+ },
+ {
+  "id": "E01C40",
+  "jp": "オアシス１",
+  "en": "Oasis 1"
+ },
+ {
+  "id": "E01C4C",
+  "jp": "オアシス２",
+  "en": "Oasis 2"
+ },
+ {
+  "id": "E01C58",
+  "jp": "オアシス３",
+  "en": "Oasis 3"
+ },
+ {
+  "id": "E01C64",
+  "jp": "オアシス４",
+  "en": "Oasis 4"
+ },
+ {
+  "id": "E01C70",
+  "jp": "オアシス５",
+  "en": "Oasis 5"
+ },
+ {
+  "id": "E01C7C",
+  "jp": "フォーマット",
+  "en": "Format"
+ },
+ {
+  "id": "E01C8C",
+  "jp": "キャンセル",
+  "en": "Cancel"
+ },
+ {
+  "id": "E01C98",
+  "jp": "イラーブリタ周辺",
+  "en": "Around Ilavrita"
+ },
+ {
+  "id": "E01CAC",
+  "jp": "ラミヤカ人の道",
+  "en": "Ramyakan Road"
+ },
+ {
+  "id": "E01CC0",
+  "jp": "地の国ダイティヤ",
+  "en": "Land of Daitya"
+ },
+ {
+  "id": "E01CD4",
+  "jp": "熱帯バーラタ",
+  "en": "Tropical Bharata"
+ },
+ {
+  "id": "E01CE4",
+  "jp": "ヴリトラの背",
+  "en": "Vritra's Back"
+ },
+ {
+  "id": "E01CF4",
+  "jp": "黄昏のウッタラカンド",
+  "en": "Twilit Uttarakhand"
+ },
+ {
+  "id": "E01D0C",
+  "jp": "天界トライローキヤ",
+  "en": "Heaven Trailokya"
+ },
+ {
+  "id": "E01D24",
+  "jp": "演習区画",
+  "en": "Training Area"
+ },
+ {
+  "id": "E01DCC",
+  "jp": "セーブ中です",
+  "en": "Saving"
+ },
+ {
+  "id": "E01DFC",
+  "jp": "チェック中です",
+  "en": "Checking"
+ },
+ {
+  "id": "E01E2C",
+  "jp": "フォーマット中　です",
+  "en": "Formatting"
+ },
+ {
+  "id": "E01E64",
+  "jp": "セーブ終了",
+  "en": "Saved"
+ },
+ {
+  "id": "E01F10",
+  "jp": "バイブレーション",
+  "en": "Vibration"
+ },
+ {
+  "id": "E01F24",
+  "jp": "メモリーカード",
+  "en": "Memory Card"
+ },
+ {
+  "id": "E01F34",
+  "jp": "コンフィグ",
+  "en": "Settings"
+ },
+ {
+  "id": "E01F40",
+  "jp": "アイテム管理",
+  "en": "Items"
+ },
+ {
+  "id": "E01F50",
+  "jp": "メンバー管理",
+  "en": "Members"
+ },
+ {
+  "id": "E01F60",
+  "jp": "ライブラリ",
+  "en": "Library"
+ },
+ {
+  "id": "E01F6C",
+  "jp": "コレクション",
+  "en": "Collection"
+ },
+ {
+  "id": "E02228",
+  "jp": "を手に入れた",
+  "en": "obtained"
+ },
+ {
+  "id": "E02278",
+  "jp": "種別装備習得",
+  "en": "Type Gear Skill"
+ },
+ {
+  "id": "E09BB4",
+  "jp": "攻撃力が",
+  "en": "Attack"
+ },
+ {
+  "id": "E09BC0",
+  "jp": "減少した",
+  "en": "down"
+ },
+ {
+  "id": "E09BD0",
+  "jp": "増加した",
+  "en": "up"
+ },
+ {
+  "id": "E09C00",
+  "jp": "使用できません",
+  "en": "Can't be used"
+ },
+ {
+  "id": "E09C10",
+  "jp": "防御力が",
+  "en": "Defense"
+ },
+ {
+  "id": "E09C3C",
+  "jp": "を装備した",
+  "en": "equipped"
+ },
+ {
+  "id": "E09C4C",
+  "jp": "の技を覚えた",
+  "en": "learned"
+ },
+ {
+  "id": "E09C5C",
+  "jp": "のスキルを　身につけた",
+  "en": "skill learned"
+ },
+ {
+  "id": "E09C74",
+  "jp": "のスキルが　ＵＰした",
+  "en": "skill went up"
+ },
+ {
+  "id": "E09C8C",
+  "jp": "武力がＵＰした",
+  "en": "Might up"
+ },
+ {
+  "id": "E09C9C",
+  "jp": "知力がＵＰした",
+  "en": "Wits up"
+ },
+ {
+  "id": "E09CAC",
+  "jp": "魅力がＵＰした",
+  "en": "Charm up"
+ },
+ {
+  "id": "E09CDC",
+  "jp": "に進化した",
+  "en": "class up!"
+ },
+ {
+  "id": "E09CE8",
+  "jp": "に退化した",
+  "en": "class down"
+ },
+ {
+  "id": "E09CF4",
+  "jp": "を手に入れた",
+  "en": "obtained"
+ },
+ {
+  "id": "E09D04",
+  "jp": "に乗り換えた",
+  "en": "boarded"
+ },
+ {
+  "id": "E09D14",
+  "jp": "を装備した",
+  "en": "equipped"
+ },
+ {
+  "id": "E09D20",
+  "jp": "馬力が足りません",
+  "en": "Too little power"
+ },
+ {
+  "id": "E09D60",
+  "jp": "枚分の交易が必要だ。",
+  "en": "more gold coins."
+ },
+ {
+  "id": "E09D78",
+  "jp": "を買っていってくれ。",
+  "en": "is for sale. Buy some!"
+ },
+ {
+  "id": "E09DE0",
+  "jp": "が手に入るだろう。",
+  "en": "for yourself."
+ },
+ {
+  "id": "E09E10",
+  "jp": "を発見！",
+  "en": "found!"
+ },
+ {
+  "id": "E09E34",
+  "jp": "に遭遇！",
+  "en": "ahead!"
+ },
+ {
+  "id": "E09E40",
+  "jp": "別の商隊の",
+  "en": "The caravan of"
+ },
+ {
+  "id": "E09E4C",
+  "jp": "を持っていた。",
+  "en": "was in their hands."
+ },
+ {
+  "id": "E09E5C",
+  "jp": "に行ったようだ。",
+  "en": "is where they went."
+ },
+ {
+  "id": "E103F80",
+  "jp": "名前",
+  "en": "Name"
+ },
+ {
+  "id": "E103FD8",
+  "jp": "戦う",
+  "en": "Fight"
+ },
+ {
+  "id": "E103FE0",
+  "jp": "逃げる",
+  "en": "Escape"
+ },
+ {
+  "id": "E104004",
+  "jp": "値段：",
+  "en": "Price:"
+ },
+ {
+  "id": "E10400C",
+  "jp": "名声",
+  "en": "Fame"
+ },
+ {
+  "id": "E104014",
+  "jp": "上昇",
+  "en": "up"
+ },
+ {
+  "id": "E10401C",
+  "jp": "）",
+  "en": ")"
+ },
+ {
+  "id": "E10402C",
+  "jp": "発表",
+  "en": "Present"
+ },
+ {
+  "id": "E104034",
+  "jp": "交渉",
+  "en": "Barter"
+ },
+ {
+  "id": "E10403C",
+  "jp": "戦闘",
+  "en": "Battle"
+ },
+ {
+  "id": "E104058",
+  "jp": "攻撃",
+  "en": "Attack"
+ },
+ {
+  "id": "E104060",
+  "jp": "防御",
+  "en": "Defend"
+ },
+ {
+  "id": "E104068",
+  "jp": "特殊",
+  "en": "Special"
+ },
+ {
+  "id": "E104070",
+  "jp": "退却",
+  "en": "Retreat"
+ },
+ {
+  "id": "E104098",
+  "jp": "破損",
+  "en": "broke"
+ },
+ {
+  "id": "E1040C0",
+  "jp": "使う",
+  "en": "Use"
+ },
+ {
+  "id": "E1040C8",
+  "jp": "捨てる",
+  "en": "Drop"
+ },
+ {
+  "id": "E1040E0",
+  "jp": "上書き",
+  "en": "Replace"
+ },
+ {
+  "id": "E1040EC",
+  "jp": "ＯＮ",
+  "en": "On"
+ },
+ {
+  "id": "E1040F4",
+  "jp": "ＯＦＦ",
+  "en": "Off"
+ },
+ {
+  "id": "E104148",
+  "jp": "食料",
+  "en": "Food"
+ },
+ {
+  "id": "E104150",
+  "jp": "燃料",
+  "en": "Fuel"
+ },
+ {
+  "id": "E104158",
+  "jp": "戦闘",
+  "en": "Atk"
+ },
+ {
+  "id": "E104160",
+  "jp": "探険",
+  "en": "Find"
+ },
+ {
+  "id": "E104168",
+  "jp": "積載",
+  "en": "Load"
+ },
+ {
+  "id": "E104170",
+  "jp": "名声",
+  "en": "Fame"
+ },
+ {
+  "id": "E104178",
+  "jp": "金貨",
+  "en": "Gold"
+ },
+ {
+  "id": "E104190",
+  "jp": "ＬＶ・",
+  "en": "LV"
+ },
+ {
+  "id": "E1041A4",
+  "jp": "お金",
+  "en": "Money"
+ },
+ {
+  "id": "E1041AC",
+  "jp": "食料",
+  "en": "Food"
+ },
+ {
+  "id": "E1041B4",
+  "jp": "燃料",
+  "en": "Fuel"
+ },
+ {
+  "id": "E104458",
+  "jp": "武器",
+  "en": "Weapon"
+ },
+ {
+  "id": "E104460",
+  "jp": "調理",
+  "en": "Cooking"
+ },
+ {
+  "id": "E104468",
+  "jp": "呪医",
+  "en": "Shaman"
+ },
+ {
+  "id": "E104470",
+  "jp": "家畜",
+  "en": "Animals"
+ },
+ {
+  "id": "E104478",
+  "jp": "服飾",
+  "en": "Clothes"
+ },
+ {
+  "id": "E104480",
+  "jp": "と",
+  "en": "&"
+ },
+ {
+  "id": "E1044BC",
+  "jp": "は、",
+  "en": ":"
+ }
+]

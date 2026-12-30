@@ -1,0 +1,28 @@
+# game data, builds, saves
+*.bin
+*.cue
+*.iso
+*.chd
+*.xdelta
+*.mcd
+*.sav
+/incoming/
+work/output/
+work/emulator/
+work/playtests/
+work/bpe_cache.json
+work/build_errors.txt
+# scratch pictures made by the tools
+work/ui/*.png
+work/ui/tims.txt
+work/ui/shots/
+work/ui/sheets/
+work/ui/preview/
+work/ui/scene/
+work/ui/steps/
+# Japanese script text: never commit (AGENTS.md)
+work/source/
+work/translation/*/src/
+work/translation/*/*.json
+!work/translation/*/*.en.json
+__pycache__/

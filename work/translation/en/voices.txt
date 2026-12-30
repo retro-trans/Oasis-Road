@@ -1,0 +1,34 @@
+# battle victory voices: <character id>.<XA channel> English subtitle, shown in a popup of its own on the victory screen
+# wrapped automatically: 8 cells x 2 rows per page, at most 2 pages
+0.0 The battle is over!
+0.1 Blood that loves battle must run in our veins, too.
+0.3 What I seek lies beyond this road.
+1.0 The beasts are moving, too, slowly, where no people live.
+1.1 It's like the war on the steppe. I hope Mother is well.
+1.2 That voice calling me... where is it coming from?
+2.0 Let's catch more beasts!
+2.1 Do you know where the Robe of Light is?
+2.2 Let's do it some more!
+2.3 I wonder if Mah is having fun.
+3.0 Isn't there anyone with more fight in them?
+3.1 Did you get it properly? It may be the last one.
+3.2 Come at me any time!
+3.3 Don't think you can beat us in battle!
+4.0 The same trick won't work on me.
+6.0 Don't push these old bones too hard.
+7.0 The beasts do have a certain charm, don't they?
+7.1 I hope they're all right. They must have their own road.
+7.2 My blood is boiling. So I share the same blood as you.
+7.3 Oh, no. This is no time for people to fight each other.
+9.0 Do I have to deal with this every single time?
+9.2 Go do it somewhere else, will you?
+9.3 What are you doing? That's dangerous!
+10.0 Oh? This was meant to be Haurvatat's turn.
+10.1 Do the foes on the road guide us, too, I wonder?
+10.2 My, how rough you are.
+10.3 I'm so sorry.
+11.0 We did it!
+11.2 Pull yourself together!
+12.0 My sister should just do this kind of thing by herself.
+12.1 I don't want any more scary things.
+12.2 My sister could do this kind of thing all by herself, too.

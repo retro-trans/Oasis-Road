@@ -1,0 +1,262 @@
+[
+ {
+  "id": "E07C50",
+  "jp": "ファイター",
+  "en": "Fighter"
+ },
+ {
+  "id": "E07CA0",
+  "jp": "ウォーリアー",
+  "en": "Warrior"
+ },
+ {
+  "id": "E07CF4",
+  "jp": "ウォーロック",
+  "en": "Warlock"
+ },
+ {
+  "id": "E07D38",
+  "jp": "フォクス",
+  "en": "Fox"
+ },
+ {
+  "id": "E07D8C",
+  "jp": "ミスティック",
+  "en": "Mystic"
+ },
+ {
+  "id": "E07DE0",
+  "jp": "プローヒタ",
+  "en": "Purohita"
+ },
+ {
+  "id": "E07E30",
+  "jp": "ノマッド",
+  "en": "Nomad"
+ },
+ {
+  "id": "E07E88",
+  "jp": "フェニックス",
+  "en": "Phoenix"
+ },
+ {
+  "id": "E07ED8",
+  "jp": "スィーア",
+  "en": "Seer"
+ },
+ {
+  "id": "E07F28",
+  "jp": "スケルトン",
+  "en": "Skeleton"
+ },
+ {
+  "id": "E07F70",
+  "jp": "バガ",
+  "en": "Bhaga"
+ },
+ {
+  "id": "E07FBC",
+  "jp": "アリマン幼生",
+  "en": "Young Aryaman"
+ },
+ {
+  "id": "E08010",
+  "jp": "ミトラ",
+  "en": "Mitra"
+ },
+ {
+  "id": "E08060",
+  "jp": "シャーマン",
+  "en": "Shaman"
+ },
+ {
+  "id": "E080B4",
+  "jp": "チキン",
+  "en": "Chicken"
+ },
+ {
+  "id": "E080F8",
+  "jp": "おたま",
+  "en": "Tadpole"
+ },
+ {
+  "id": "E08144",
+  "jp": "かみつき草",
+  "en": "Snapweed"
+ },
+ {
+  "id": "E08198",
+  "jp": "かみつき鳥",
+  "en": "Snapbird"
+ },
+ {
+  "id": "E081E8",
+  "jp": "アンシャ",
+  "en": "Amsha"
+ },
+ {
+  "id": "E08234",
+  "jp": "カエル",
+  "en": "Frog"
+ },
+ {
+  "id": "E08278",
+  "jp": "アリマン",
+  "en": "Aryaman"
+ },
+ {
+  "id": "E082C8",
+  "jp": "ワイヴァーン",
+  "en": "Wyvern"
+ },
+ {
+  "id": "E08314",
+  "jp": "ドラゴン",
+  "en": "Dragon"
+ },
+ {
+  "id": "E08368",
+  "jp": "ウーズ",
+  "en": "Ooze"
+ },
+ {
+  "id": "E083BC",
+  "jp": "ビーストマスター",
+  "en": "Beastmaster"
+ },
+ {
+  "id": "E08408",
+  "jp": "黒ヤギ",
+  "en": "Black Goat"
+ },
+ {
+  "id": "E08458",
+  "jp": "砂タコ",
+  "en": "Sand Octopus"
+ },
+ {
+  "id": "E084AC",
+  "jp": "ブーブー",
+  "en": "Boo-boo"
+ },
+ {
+  "id": "E08500",
+  "jp": "ルドラ",
+  "en": "Rudra"
+ },
+ {
+  "id": "E08558",
+  "jp": "ダクシャ",
+  "en": "Daksha"
+ },
+ {
+  "id": "E085B0",
+  "jp": "ニルヴァーナ",
+  "en": "Nirvana"
+ },
+ {
+  "id": "E085C4",
+  "jp": "ヴァルナ",
+  "en": "Varuna"
+ },
+ {
+  "id": "E085D8",
+  "jp": "レッドウーズ",
+  "en": "Red Ooze"
+ },
+ {
+  "id": "E085EC",
+  "jp": "ブルーウーズ",
+  "en": "Blue Ooze"
+ },
+ {
+  "id": "E08600",
+  "jp": "イエローウーズ",
+  "en": "Yellow Ooze"
+ },
+ {
+  "id": "E08614",
+  "jp": "ゴールドウーズ",
+  "en": "Gold Ooze"
+ },
+ {
+  "id": "E08628",
+  "jp": "ブラックウーズ",
+  "en": "Black Ooze"
+ },
+ {
+  "id": "E0863C",
+  "jp": "サラマンダ",
+  "en": "Salamander"
+ },
+ {
+  "id": "E08650",
+  "jp": "ロイヤルドラゴン",
+  "en": "Royal Dragon"
+ },
+ {
+  "id": "E08664",
+  "jp": "ガルシアフロッグ",
+  "en": "Garcia Frog"
+ },
+ {
+  "id": "E08678",
+  "jp": "スノートード",
+  "en": "Snow Toad"
+ },
+ {
+  "id": "E0868C",
+  "jp": "ブルーヴァルナ",
+  "en": "Blue Varuna"
+ },
+ {
+  "id": "E086A0",
+  "jp": "スチールヴァルナ",
+  "en": "Steel Varuna"
+ },
+ {
+  "id": "E086B4",
+  "jp": "サハスラーラ",
+  "en": "Sahasrara"
+ },
+ {
+  "id": "E086C8",
+  "jp": "タカ",
+  "en": "Hawk"
+ },
+ {
+  "id": "E086DC",
+  "jp": "神獣ルドラ",
+  "en": "Divine Rudra"
+ },
+ {
+  "id": "E086F0",
+  "jp": "神獣アリマン",
+  "en": "Divine Aryaman"
+ },
+ {
+  "id": "E08704",
+  "jp": "神獣バガ",
+  "en": "Divine Bhaga"
+ },
+ {
+  "id": "E08718",
+  "jp": "神獣アンシャ",
+  "en": "Divine Amsha"
+ },
+ {
+  "id": "E0872C",
+  "jp": "神獣ヴァルナ",
+  "en": "Divine Varuna"
+ },
+ {
+  "id": "E08740",
+  "jp": "神獣ミトラ",
+  "en": "Divine Mitra"
+ },
+ {
+  "id": "E08754",
+  "jp": "神獣ダクシャ",
+  "en": "Divine Daksha"
+ }
+]

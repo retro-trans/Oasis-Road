@@ -1,0 +1,1297 @@
+[
+ {
+  "id": "E022E4",
+  "jp": "獣骨",
+  "en": "Bone"
+ },
+ {
+  "id": "E02334",
+  "jp": "マーモット",
+  "en": "Marmot"
+ },
+ {
+  "id": "E02384",
+  "jp": "おおとり",
+  "en": "Great Bird"
+ },
+ {
+  "id": "E023D4",
+  "jp": "フン",
+  "en": "Dung"
+ },
+ {
+  "id": "E02420",
+  "jp": "獣毛",
+  "en": "Beast Hair"
+ },
+ {
+  "id": "E02468",
+  "jp": "甲殻",
+  "en": "Carapace"
+ },
+ {
+  "id": "E024B8",
+  "jp": "肉",
+  "en": "Meat"
+ },
+ {
+  "id": "E02508",
+  "jp": "草の種",
+  "en": "Grass Seed"
+ },
+ {
+  "id": "E02558",
+  "jp": "野犬",
+  "en": "Wild Dog"
+ },
+ {
+  "id": "E025A4",
+  "jp": "獣皮",
+  "en": "Hide"
+ },
+ {
+  "id": "E025F0",
+  "jp": "牙",
+  "en": "Fang"
+ },
+ {
+  "id": "E02640",
+  "jp": "ブタ",
+  "en": "Pig"
+ },
+ {
+  "id": "E02690",
+  "jp": "肝の石",
+  "en": "Gallstone"
+ },
+ {
+  "id": "E026D8",
+  "jp": "タカ",
+  "en": "Hawk"
+ },
+ {
+  "id": "E02724",
+  "jp": "編み草",
+  "en": "Weave Grass"
+ },
+ {
+  "id": "E02774",
+  "jp": "つる草",
+  "en": "Vine"
+ },
+ {
+  "id": "E027C4",
+  "jp": "きのこ",
+  "en": "Mushroom"
+ },
+ {
+  "id": "E02814",
+  "jp": "羽根",
+  "en": "Feather"
+ },
+ {
+  "id": "E0285C",
+  "jp": "木のつる",
+  "en": "Woody Vine"
+ },
+ {
+  "id": "E028AC",
+  "jp": "毛皮",
+  "en": "Fur"
+ },
+ {
+  "id": "E028FC",
+  "jp": "角",
+  "en": "Horn"
+ },
+ {
+  "id": "E02948",
+  "jp": "白ヤギ",
+  "en": "White Goat"
+ },
+ {
+  "id": "E02990",
+  "jp": "しっぽ",
+  "en": "Tail"
+ },
+ {
+  "id": "E029D8",
+  "jp": "野生馬",
+  "en": "Wild Horse"
+ },
+ {
+  "id": "E02A24",
+  "jp": "白髪草",
+  "en": "White Grass"
+ },
+ {
+  "id": "E02A74",
+  "jp": "トラップ",
+  "en": "Trap"
+ },
+ {
+  "id": "E02AC4",
+  "jp": "呼子",
+  "en": "Whistle"
+ },
+ {
+  "id": "E02B14",
+  "jp": "吸収の杖",
+  "en": "Absorb Staff"
+ },
+ {
+  "id": "E02B64",
+  "jp": "フン集め",
+  "en": "Dung Picker"
+ },
+ {
+  "id": "E02BA8",
+  "jp": "ミルク壷",
+  "en": "Milk Jar"
+ },
+ {
+  "id": "E02BE8",
+  "jp": "番犬",
+  "en": "Watchdog"
+ },
+ {
+  "id": "E02C34",
+  "jp": "砕活犬",
+  "en": "Saluki"
+ },
+ {
+  "id": "E02C78",
+  "jp": "馬",
+  "en": "Horse"
+ },
+ {
+  "id": "E02CC8",
+  "jp": "天馬",
+  "en": "Pegasus"
+ },
+ {
+  "id": "E02D1C",
+  "jp": "蒼天馬",
+  "en": "Sky Horse"
+ },
+ {
+  "id": "E02D68",
+  "jp": "鳴殻馬",
+  "en": "Shellhoof"
+ },
+ {
+  "id": "E02DB0",
+  "jp": "ラクダ",
+  "en": "Camel"
+ },
+ {
+  "id": "E02E00",
+  "jp": "ヤク",
+  "en": "Yak"
+ },
+ {
+  "id": "E02E50",
+  "jp": "ミルク",
+  "en": "Milk"
+ },
+ {
+  "id": "E02E9C",
+  "jp": "干し肉",
+  "en": "Dried Meat"
+ },
+ {
+  "id": "E02EE8",
+  "jp": "岩塩",
+  "en": "Rock Salt"
+ },
+ {
+  "id": "E02F2C",
+  "jp": "カイコ",
+  "en": "Silkworm"
+ },
+ {
+  "id": "E02F70",
+  "jp": "ワナの本",
+  "en": "Trap Book"
+ },
+ {
+  "id": "E02FC0",
+  "jp": "呼子の本",
+  "en": "Whistle Book"
+ },
+ {
+  "id": "E0300C",
+  "jp": "吸収の本",
+  "en": "Absorb Book"
+ },
+ {
+  "id": "E03058",
+  "jp": "武器スキル",
+  "en": "Weapon Book"
+ },
+ {
+  "id": "E0309C",
+  "jp": "調理スキル",
+  "en": "Cooking Book"
+ },
+ {
+  "id": "E030E0",
+  "jp": "呪医スキル",
+  "en": "Shaman Book"
+ },
+ {
+  "id": "E03120",
+  "jp": "家畜スキル",
+  "en": "Animal Book"
+ },
+ {
+  "id": "E03170",
+  "jp": "服飾スキル",
+  "en": "Clothes Book"
+ },
+ {
+  "id": "E031C0",
+  "jp": "忘れる",
+  "en": "Forget"
+ },
+ {
+  "id": "E0320C",
+  "jp": "狩り鷹",
+  "en": "Hunting Hawk"
+ },
+ {
+  "id": "E03254",
+  "jp": "光る布",
+  "en": "Shiny Cloth"
+ },
+ {
+  "id": "E032A4",
+  "jp": "ウーツ合金",
+  "en": "Wootz Alloy"
+ },
+ {
+  "id": "E032F8",
+  "jp": "肉ヤギ",
+  "en": "Meat Goat"
+ },
+ {
+  "id": "E03348",
+  "jp": "まき貝",
+  "en": "Spiral Shell"
+ },
+ {
+  "id": "E03390",
+  "jp": "紐",
+  "en": "Cord"
+ },
+ {
+  "id": "E033E0",
+  "jp": "シカ",
+  "en": "Deer"
+ },
+ {
+  "id": "E03430",
+  "jp": "綿花",
+  "en": "Cotton"
+ },
+ {
+  "id": "E03478",
+  "jp": "綿布",
+  "en": "Cotton Cloth"
+ },
+ {
+  "id": "E034C8",
+  "jp": "衣類",
+  "en": "Clothing"
+ },
+ {
+  "id": "E03518",
+  "jp": "麻",
+  "en": "Hemp"
+ },
+ {
+  "id": "E03568",
+  "jp": "麻布",
+  "en": "Hemp Cloth"
+ },
+ {
+  "id": "E035AC",
+  "jp": "麻の服",
+  "en": "Hemp Clothes"
+ },
+ {
+  "id": "E035F4",
+  "jp": "絹糸",
+  "en": "Silk Thread"
+ },
+ {
+  "id": "E03644",
+  "jp": "絹布",
+  "en": "Silk Cloth"
+ },
+ {
+  "id": "E03690",
+  "jp": "絹織物",
+  "en": "Silk Fabric"
+ },
+ {
+  "id": "E036E0",
+  "jp": "高山すみれ",
+  "en": "Alpine Violet"
+ },
+ {
+  "id": "E0372C",
+  "jp": "雪水晶",
+  "en": "Snow Crystal"
+ },
+ {
+  "id": "E03778",
+  "jp": "すみれ赤",
+  "en": "Violet Red"
+ },
+ {
+  "id": "E037C4",
+  "jp": "すみれ青",
+  "en": "Violet Blue"
+ },
+ {
+  "id": "E03808",
+  "jp": "跳び虫",
+  "en": "Hopper"
+ },
+ {
+  "id": "E0384C",
+  "jp": "乳香",
+  "en": "Frankincense"
+ },
+ {
+  "id": "E03894",
+  "jp": "香餅",
+  "en": "Incense Cake"
+ },
+ {
+  "id": "E038E0",
+  "jp": "オリーブ油",
+  "en": "Olive Oil"
+ },
+ {
+  "id": "E03924",
+  "jp": "香料",
+  "en": "Perfume"
+ },
+ {
+  "id": "E03974",
+  "jp": "タカラ貝",
+  "en": "Cowrie"
+ },
+ {
+  "id": "E039BC",
+  "jp": "珊瑚",
+  "en": "Coral"
+ },
+ {
+  "id": "E039FC",
+  "jp": "真珠",
+  "en": "Pearl"
+ },
+ {
+  "id": "E03A48",
+  "jp": "べっ甲",
+  "en": "Tortoise"
+ },
+ {
+  "id": "E03A94",
+  "jp": "干物",
+  "en": "Dried Fish"
+ },
+ {
+  "id": "E03AE4",
+  "jp": "紫貝",
+  "en": "Purple Shell"
+ },
+ {
+  "id": "E03B38",
+  "jp": "貴石",
+  "en": "Rare Stone"
+ },
+ {
+  "id": "E03B88",
+  "jp": "宝玉",
+  "en": "Gem"
+ },
+ {
+  "id": "E03BD8",
+  "jp": "細工物",
+  "en": "Craftwork"
+ },
+ {
+  "id": "E03C2C",
+  "jp": "宝石細工",
+  "en": "Jewelry"
+ },
+ {
+  "id": "E03C7C",
+  "jp": "茶",
+  "en": "Tea"
+ },
+ {
+  "id": "E03CD0",
+  "jp": "犀の角",
+  "en": "Rhino Horn"
+ },
+ {
+  "id": "E03D10",
+  "jp": "木材",
+  "en": "Timber"
+ },
+ {
+  "id": "E03D5C",
+  "jp": "器",
+  "en": "Vessel"
+ },
+ {
+  "id": "E03DA8",
+  "jp": "ウルシ",
+  "en": "Lacquer Sap"
+ },
+ {
+  "id": "E03DEC",
+  "jp": "漆器",
+  "en": "Lacquerware"
+ },
+ {
+  "id": "E03E3C",
+  "jp": "香木",
+  "en": "Fragrantwood"
+ },
+ {
+  "id": "E03E8C",
+  "jp": "孔雀",
+  "en": "Peacock"
+ },
+ {
+  "id": "E03EDC",
+  "jp": "乾燥果物",
+  "en": "Dried Fruit"
+ },
+ {
+  "id": "E03F2C",
+  "jp": "アヤス鋼板",
+  "en": "Ayas Plate"
+ },
+ {
+  "id": "E03F74",
+  "jp": "緑の金鉱石",
+  "en": "Green Gold"
+ },
+ {
+  "id": "E03FB8",
+  "jp": "青の銅鉱石",
+  "en": "Blue Copper"
+ },
+ {
+  "id": "E03FFC",
+  "jp": "赤の水銀鉱石",
+  "en": "Red Mercury"
+ },
+ {
+  "id": "E04044",
+  "jp": "黄色のブラス",
+  "en": "Yellow Brass"
+ },
+ {
+  "id": "E04090",
+  "jp": "金色の銀鉱石",
+  "en": "Gold Silver"
+ },
+ {
+  "id": "E040D4",
+  "jp": "黒のアヤス金",
+  "en": "Black Ayas"
+ },
+ {
+  "id": "E04128",
+  "jp": "青土",
+  "en": "Slip Clay"
+ },
+ {
+  "id": "E04174",
+  "jp": "金緑土",
+  "en": "Beryl Clay"
+ },
+ {
+  "id": "E041C4",
+  "jp": "白砂",
+  "en": "White Sand"
+ },
+ {
+  "id": "E0420C",
+  "jp": "黒砂",
+  "en": "Black Sand"
+ },
+ {
+  "id": "E04254",
+  "jp": "ゆう薬",
+  "en": "Glaze"
+ },
+ {
+  "id": "E042A4",
+  "jp": "磁器",
+  "en": "Porcelain"
+ },
+ {
+  "id": "E042F8",
+  "jp": "玉器",
+  "en": "Jade Vessel"
+ },
+ {
+  "id": "E0434C",
+  "jp": "綿摘みのくし",
+  "en": "Cotton Comb"
+ },
+ {
+  "id": "E043A0",
+  "jp": "ターバン",
+  "en": "Turban"
+ },
+ {
+  "id": "E043F4",
+  "jp": "金緑の布",
+  "en": "Beryl Cloth"
+ },
+ {
+  "id": "E04448",
+  "jp": "麻の紙",
+  "en": "Hemp Paper"
+ },
+ {
+  "id": "E0449C",
+  "jp": "小物入れ",
+  "en": "Trinket Box"
+ },
+ {
+  "id": "E044F0",
+  "jp": "金緑の衣",
+  "en": "Beryl Robe"
+ },
+ {
+  "id": "E04544",
+  "jp": "パルカの布",
+  "en": "Parka's Silk"
+ },
+ {
+  "id": "E04598",
+  "jp": "聖仙の衣",
+  "en": "Sage's Robe"
+ },
+ {
+  "id": "E045EC",
+  "jp": "薄絹",
+  "en": "Sheer Silk"
+ },
+ {
+  "id": "E04640",
+  "jp": "ルルの薄衣",
+  "en": "Lulu's Gown"
+ },
+ {
+  "id": "E04694",
+  "jp": "紫絹の衣",
+  "en": "Purple Silk"
+ },
+ {
+  "id": "E046E8",
+  "jp": "紫の冠",
+  "en": "Purple Crown"
+ },
+ {
+  "id": "E0473C",
+  "jp": "ドルヴァの旗",
+  "en": "Dolva's Flag"
+ },
+ {
+  "id": "E04790",
+  "jp": "光の印",
+  "en": "Seal of Light"
+ },
+ {
+  "id": "E047E4",
+  "jp": "すみれ小鉢",
+  "en": "Violet Bowl"
+ },
+ {
+  "id": "E04838",
+  "jp": "すみれ赤球根",
+  "en": "Violet Bulb"
+ },
+ {
+  "id": "E0488C",
+  "jp": "巨大結晶",
+  "en": "Huge Crystal"
+ },
+ {
+  "id": "E048E0",
+  "jp": "青結晶",
+  "en": "Blue Crystal"
+ },
+ {
+  "id": "E04934",
+  "jp": "タカラ貝の笛",
+  "en": "Cowrie Flute"
+ },
+ {
+  "id": "E04988",
+  "jp": "貝の茶碗",
+  "en": "Shell Bowl"
+ },
+ {
+  "id": "E049DC",
+  "jp": "香りのセット",
+  "en": "Scent Set"
+ },
+ {
+  "id": "E04A30",
+  "jp": "虫の羽の飾り",
+  "en": "Wing Brooch"
+ },
+ {
+  "id": "E04A84",
+  "jp": "地元の香水",
+  "en": "Local Scent"
+ },
+ {
+  "id": "E04AD8",
+  "jp": "髪差し油",
+  "en": "Hair Oil"
+ },
+ {
+  "id": "E04B2C",
+  "jp": "ヒューイの５",
+  "en": "Huey No. 5"
+ },
+ {
+  "id": "E04B80",
+  "jp": "花水晶",
+  "en": "Rose Quartz"
+ },
+ {
+  "id": "E04BD4",
+  "jp": "虫入りコハク",
+  "en": "Bug in Amber"
+ },
+ {
+  "id": "E04C28",
+  "jp": "動物意匠の櫛",
+  "en": "Beast Comb"
+ },
+ {
+  "id": "E04C7C",
+  "jp": "星の尺杖",
+  "en": "Star Staff"
+ },
+ {
+  "id": "E04CD0",
+  "jp": "木彫りの像",
+  "en": "Wood Statue"
+ },
+ {
+  "id": "E04D24",
+  "jp": "柿渋の汁椀",
+  "en": "Tannin Bowl"
+ },
+ {
+  "id": "E04D78",
+  "jp": "青黒の薬入れ",
+  "en": "Medicine Box"
+ },
+ {
+  "id": "E04DCC",
+  "jp": "青藍の漆器",
+  "en": "Indigo Bowl"
+ },
+ {
+  "id": "E04E20",
+  "jp": "おしろい",
+  "en": "Face Powder"
+ },
+ {
+  "id": "E04E74",
+  "jp": "蛇紋の剣",
+  "en": "Snake Sword"
+ },
+ {
+  "id": "E04EC8",
+  "jp": "竜の像",
+  "en": "Dragon Idol"
+ },
+ {
+  "id": "E04F1C",
+  "jp": "鳥の像",
+  "en": "Bird Idol"
+ },
+ {
+  "id": "E04F70",
+  "jp": "虫の像",
+  "en": "Insect Idol"
+ },
+ {
+  "id": "E04FC4",
+  "jp": "メタルルドラ",
+  "en": "Metal Rudra"
+ },
+ {
+  "id": "E05018",
+  "jp": "メタルミトラ",
+  "en": "Metal Mitra"
+ },
+ {
+  "id": "E0506C",
+  "jp": "イカとっくり",
+  "en": "Squid Flask"
+ },
+ {
+  "id": "E050C0",
+  "jp": "珊瑚の宝玉",
+  "en": "Coral Gem"
+ },
+ {
+  "id": "E05114",
+  "jp": "黒真珠",
+  "en": "Black Pearl"
+ },
+ {
+  "id": "E05168",
+  "jp": "犀角の細工",
+  "en": "Horn Carving"
+ },
+ {
+  "id": "E051BC",
+  "jp": "孔雀の剥製",
+  "en": "Peacock Doll"
+ },
+ {
+  "id": "E05210",
+  "jp": "木の実の飾り",
+  "en": "Acorn Charm"
+ },
+ {
+  "id": "E05264",
+  "jp": "髪差し",
+  "en": "Hairpin"
+ },
+ {
+  "id": "E052B8",
+  "jp": "茶道具",
+  "en": "Tea Set"
+ },
+ {
+  "id": "E0530C",
+  "jp": "黒檀のパイプ",
+  "en": "Ebony Pipe"
+ },
+ {
+  "id": "E05360",
+  "jp": "高級コート",
+  "en": "Fine Coat"
+ },
+ {
+  "id": "E053B4",
+  "jp": "羽衣",
+  "en": "Feather Robe"
+ },
+ {
+  "id": "E05408",
+  "jp": "青真珠",
+  "en": "Blue Pearl"
+ },
+ {
+  "id": "E0545C",
+  "jp": "焼ガラスの鯉",
+  "en": "Glass Carp"
+ },
+ {
+  "id": "E054B0",
+  "jp": "香炉",
+  "en": "Censer"
+ },
+ {
+  "id": "E05504",
+  "jp": "光る宝石細工",
+  "en": "Light Jewel"
+ },
+ {
+  "id": "E05558",
+  "jp": "緑の呪い印",
+  "en": "Green Seal"
+ },
+ {
+  "id": "E05590",
+  "jp": "赤の呪い印",
+  "en": "Red Seal"
+ },
+ {
+  "id": "E055C8",
+  "jp": "青の呪い印",
+  "en": "Blue Seal"
+ },
+ {
+  "id": "E05600",
+  "jp": "黄の呪い印",
+  "en": "Yellow Seal"
+ },
+ {
+  "id": "E05638",
+  "jp": "金の呪い印",
+  "en": "Gold Seal"
+ },
+ {
+  "id": "E05670",
+  "jp": "こん棒",
+  "en": "Club"
+ },
+ {
+  "id": "E056B8",
+  "jp": "サック",
+  "en": "Knuckles"
+ },
+ {
+  "id": "E0570C",
+  "jp": "交戦用ナイフ",
+  "en": "Combat Knife"
+ },
+ {
+  "id": "E05760",
+  "jp": "汎用長剣",
+  "en": "Long Sword"
+ },
+ {
+  "id": "E057B0",
+  "jp": "一流職人の剣",
+  "en": "Master Sword"
+ },
+ {
+  "id": "E05800",
+  "jp": "硬化処理剣",
+  "en": "Hard Sword"
+ },
+ {
+  "id": "E05850",
+  "jp": "鉱物用切断刃",
+  "en": "Stone Cutter"
+ },
+ {
+  "id": "E058A4",
+  "jp": "ハンマー",
+  "en": "Hammer"
+ },
+ {
+  "id": "E058EC",
+  "jp": "ウーツ鋼剣",
+  "en": "Wootz Sword"
+ },
+ {
+  "id": "E05940",
+  "jp": "アヤス金の剣",
+  "en": "Ayas Sword"
+ },
+ {
+  "id": "E05990",
+  "jp": "獣の角",
+  "en": "Beast Horn"
+ },
+ {
+  "id": "E059E0",
+  "jp": "三本角の兜",
+  "en": "3-Horn Helm"
+ },
+ {
+  "id": "E05A6C",
+  "jp": "鉄のツメ",
+  "en": "Iron Claws"
+ },
+ {
+  "id": "E05ABC",
+  "jp": "魔獣の角",
+  "en": "Demon Horn"
+ },
+ {
+  "id": "E05B0C",
+  "jp": "狂獣病の虫",
+  "en": "Rabies Bug"
+ },
+ {
+  "id": "E05B58",
+  "jp": "狂獣のマスク",
+  "en": "Rabid Mask"
+ },
+ {
+  "id": "E05BA8",
+  "jp": "魔獣の瞳",
+  "en": "Demon Eye"
+ },
+ {
+  "id": "E05BFC",
+  "jp": "神獣の魂",
+  "en": "Divine Soul"
+ },
+ {
+  "id": "E05C50",
+  "jp": "獣のムチ",
+  "en": "Beast Whip"
+ },
+ {
+  "id": "E05C98",
+  "jp": "初級胸当て",
+  "en": "Breastplate"
+ },
+ {
+  "id": "E05CEC",
+  "jp": "硬皮の鎧",
+  "en": "Hard Leather"
+ },
+ {
+  "id": "E05D3C",
+  "jp": "肩よろい",
+  "en": "Shoulder Mail"
+ },
+ {
+  "id": "E05D84",
+  "jp": "牧人の鎧",
+  "en": "Herder Armor"
+ },
+ {
+  "id": "E05DCC",
+  "jp": "バトルスーツ",
+  "en": "Battle Suit"
+ },
+ {
+  "id": "E05E1C",
+  "jp": "腰当て",
+  "en": "Waist Guard"
+ },
+ {
+  "id": "E05E68",
+  "jp": "リフレックス",
+  "en": "Reflex"
+ },
+ {
+  "id": "E05EB8",
+  "jp": "ブリトラの鱗",
+  "en": "Vritra Scale"
+ },
+ {
+  "id": "E05F0C",
+  "jp": "女神の肩当て",
+  "en": "Goddess Mail"
+ },
+ {
+  "id": "E05F60",
+  "jp": "古の戦衣",
+  "en": "Ancient Garb"
+ },
+ {
+  "id": "E05FB4",
+  "jp": "獣の帽子",
+  "en": "Beast Cap"
+ },
+ {
+  "id": "E05FF4",
+  "jp": "獣の前掛け",
+  "en": "Beast Apron"
+ },
+ {
+  "id": "E06048",
+  "jp": "獣のくつ",
+  "en": "Beast Shoes"
+ },
+ {
+  "id": "E0609C",
+  "jp": "獣のマント",
+  "en": "Beast Cloak"
+ },
+ {
+  "id": "E060E4",
+  "jp": "獣の首輪",
+  "en": "Beast Collar"
+ },
+ {
+  "id": "E06130",
+  "jp": "呪いのマント",
+  "en": "Curse Cloak"
+ },
+ {
+  "id": "E06178",
+  "jp": "祝福のお守り",
+  "en": "Holy Charm"
+ },
+ {
+  "id": "E061C4",
+  "jp": "魔獣のベルト",
+  "en": "Demon Belt"
+ },
+ {
+  "id": "E06214",
+  "jp": "神獣の紋章",
+  "en": "Divine Crest"
+ },
+ {
+  "id": "E06264",
+  "jp": "光の神衣",
+  "en": "Robe of Light"
+ },
+ {
+  "id": "E062B0",
+  "jp": "プロトゴン",
+  "en": "Protogon"
+ },
+ {
+  "id": "E062FC",
+  "jp": "モノコーン",
+  "en": "Monocorn"
+ },
+ {
+  "id": "E0634C",
+  "jp": "アンギラス",
+  "en": "Anguirus"
+ },
+ {
+  "id": "E0639C",
+  "jp": "インディラー",
+  "en": "Indira"
+ },
+ {
+  "id": "E063EC",
+  "jp": "カーリヤ",
+  "en": "Kaliya"
+ },
+ {
+  "id": "E0643C",
+  "jp": "ジェスター",
+  "en": "Jester"
+ },
+ {
+  "id": "E06484",
+  "jp": "プロッパー",
+  "en": "Propper"
+ },
+ {
+  "id": "E064D0",
+  "jp": "ヴァルミラー",
+  "en": "Valmira"
+ },
+ {
+  "id": "E06520",
+  "jp": "パウリヤ",
+  "en": "Paulya"
+ },
+ {
+  "id": "E06570",
+  "jp": "シャイラスタ",
+  "en": "Shailasta"
+ },
+ {
+  "id": "E065C0",
+  "jp": "マートリー",
+  "en": "Matry"
+ },
+ {
+  "id": "E0660C",
+  "jp": "マリーアーイ",
+  "en": "Mary Ai"
+ },
+ {
+  "id": "E0665C",
+  "jp": "クリスティ",
+  "en": "Christy"
+ },
+ {
+  "id": "E066AC",
+  "jp": "パトニー",
+  "en": "Patny"
+ },
+ {
+  "id": "E066FC",
+  "jp": "アナンタ",
+  "en": "Ananta"
+ },
+ {
+  "id": "E0674C",
+  "jp": "アルナーク",
+  "en": "Arnark"
+ },
+ {
+  "id": "E06790",
+  "jp": "レーカーボウ",
+  "en": "Rekha Bow"
+ },
+ {
+  "id": "E067D8",
+  "jp": "フレシット弾",
+  "en": "Flechette"
+ },
+ {
+  "id": "E06820",
+  "jp": "アユタ砲",
+  "en": "Ayuta Cannon"
+ },
+ {
+  "id": "E06868",
+  "jp": "プラユタ砲",
+  "en": "Prayuta Gun"
+ },
+ {
+  "id": "E068B8",
+  "jp": "アルブダ砲",
+  "en": "Arbuda Gun"
+ },
+ {
+  "id": "E06908",
+  "jp": "ビィ",
+  "en": "Vi"
+ },
+ {
+  "id": "E06950",
+  "jp": "チャトル砲",
+  "en": "Chatur Gun"
+ },
+ {
+  "id": "E069A0",
+  "jp": "簡単測量君",
+  "en": "Easy Survey"
+ },
+ {
+  "id": "E069E4",
+  "jp": "測量君マニア",
+  "en": "Survey Mania"
+ },
+ {
+  "id": "E06A28",
+  "jp": "コンパス",
+  "en": "Compass"
+ },
+ {
+  "id": "E06A6C",
+  "jp": "星座早見板",
+  "en": "Star Chart"
+ },
+ {
+  "id": "E06AB0",
+  "jp": "全方位探知器",
+  "en": "Omni Sensor"
+ },
+ {
+  "id": "E06AF4",
+  "jp": "軽量コンテナ",
+  "en": "Light Cont."
+ },
+ {
+  "id": "E06B38",
+  "jp": "大容量Ｃ",
+  "en": "Large Cont."
+ },
+ {
+  "id": "E06B84",
+  "jp": "駆動コンテナ",
+  "en": "Drive Cont."
+ },
+ {
+  "id": "E06BD0",
+  "jp": "進化の火",
+  "en": "Evolve Fire"
+ },
+ {
+  "id": "E06C24",
+  "jp": "退化の火",
+  "en": "Devolve Fire"
+ },
+ {
+  "id": "E06C74",
+  "jp": "キャッポー",
+  "en": "Kyappo"
+ },
+ {
+  "id": "E06CC0",
+  "jp": "キオークメン",
+  "en": "Brain Ramen"
+ },
+ {
+  "id": "E06D00",
+  "jp": "スイミーン",
+  "en": "Sleepin'"
+ },
+ {
+  "id": "E06D34",
+  "jp": "おクシ",
+  "en": "Comb"
+ },
+ {
+  "id": "E06D80",
+  "jp": "お指輪",
+  "en": "Ring"
+ },
+ {
+  "id": "E06DC0",
+  "jp": "おリボン",
+  "en": "Ribbon"
+ },
+ {
+  "id": "E06E0C",
+  "jp": "緑カビ粉",
+  "en": "Green Mold"
+ },
+ {
+  "id": "E06E54",
+  "jp": "陶器",
+  "en": "Pottery"
+ },
+ {
+  "id": "E06EA0",
+  "jp": "イモムシ",
+  "en": "Caterpillar"
+ },
+ {
+  "id": "E06EDC",
+  "jp": "ピーマン",
+  "en": "Green Pepper"
+ },
+ {
+  "id": "E06F2C",
+  "jp": "セロリー",
+  "en": "Celery"
+ },
+ {
+  "id": "E06F7C",
+  "jp": "ニンジン",
+  "en": "Carrot"
+ },
+ {
+  "id": "E06FC8",
+  "jp": "ソフトメン",
+  "en": "Soft Noodles"
+ },
+ {
+  "id": "E07004",
+  "jp": "メンズパンツ",
+  "en": "Men's Briefs"
+ },
+ {
+  "id": "E07014",
+  "jp": "イカした男のブリーフ。",
+  "en": "Briefs for a cool guy."
+ },
+ {
+  "id": "E0702C",
+  "jp": "お金",
+  "en": "Money"
+ },
+ {
+  "id": "E0703C",
+  "jp": "食料",
+  "en": "Food"
+ },
+ {
+  "id": "E0704C",
+  "jp": "燃料",
+  "en": "Fuel"
+ }
+]

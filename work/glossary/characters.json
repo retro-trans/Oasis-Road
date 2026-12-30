@@ -1,0 +1,227 @@
+[
+ {
+  "jp": "シャシャ",
+  "en": "Shasha",
+  "nickname": "",
+  "gender": "female",
+  "position": "Shasha Yukti; explorer from Uttarakhand raised in Ilavrita, leads her caravan with Polly and Dios; id 0",
+  "personality": "bright, curious, scatterbrained; doubts herself late in the story",
+  "source": "names herself Shasha Yukti in the opening scene; portrait 12800"
+ },
+ {
+  "jp": "ポーリー・マー",
+  "en": "Polly Mah",
+  "nickname": "Mah",
+  "gender": "female",
+  "position": "steppe nomad of the mountain people, heir of the god Mitra, elder sister of Dios; id 1",
+  "personality": "gentle, thoughtful, plain-spoken",
+  "source": "introduces herself in the opening scene; Dios calls her Mah"
+ },
+ {
+  "jp": "ディオス",
+  "en": "Dios",
+  "nickname": "",
+  "gender": "male",
+  "position": "Polly's little brother; id 2",
+  "personality": "childlike, curious, short sentences, loves animals",
+  "source": "\"my little brother, Dios\""
+ },
+ {
+  "jp": "チャトラン",
+  "en": "Chatran",
+  "nickname": "",
+  "gender": "male",
+  "position": "son of the Great Matriarch, leads the beast hunters; id 3",
+  "personality": "easygoing, impatient with theory, fond of his mother",
+  "source": "portrait 12803"
+ },
+ {
+  "jp": "ドルヴァーサ",
+  "en": "Durvasa",
+  "nickname": "",
+  "gender": "male",
+  "position": "scholar in the Great Matriarch's service, Chatran's minder; id 4",
+  "personality": "dry, learned, sarcastic",
+  "source": "portrait 12804"
+ },
+ {
+  "jp": "ハヤグリーヴァ",
+  "en": "Hayagriva",
+  "nickname": "",
+  "gender": "male",
+  "position": "former bandit chief, beast hunter; id 5",
+  "personality": "blunt, practical, loves a fight and pay",
+  "source": "portrait 12805"
+ },
+ {
+  "jp": "クシャスラ",
+  "en": "Kshathra",
+  "nickname": "",
+  "gender": "male",
+  "position": "elderly scholar of myths; Rodasi calls him Master or Professor; id 6",
+  "personality": "formal, gentle, melancholy",
+  "source": "portrait 12806; voice clip about old bones"
+ },
+ {
+  "jp": "ローダシー",
+  "en": "Rodasi",
+  "nickname": "",
+  "gender": "female",
+  "position": "Kshathra's apprentice and scribe, a Hiranmayan; id 7",
+  "personality": "polite, cheerful",
+  "source": "portrait 12807"
+ },
+ {
+  "jp": "アクヴァーン",
+  "en": "Akvan",
+  "nickname": "",
+  "gender": "male",
+  "position": "lone hunter of the ancient dragons, of Ramyakan descent; id 8",
+  "personality": "brooding, self-mocking",
+  "source": "portrait 12808"
+ },
+ {
+  "jp": "シンパオ",
+  "en": "Shinpao",
+  "nickname": "",
+  "gender": "female",
+  "position": "jewelry artisan seeking an industry to save her town; id 9",
+  "personality": "cool, businesslike, teases the player",
+  "source": "portrait 12809"
+ },
+ {
+  "jp": "アールマティ",
+  "en": "Armaiti",
+  "nickname": "",
+  "gender": "female",
+  "position": "eldest of three sisters, clothiers from Kimpurusha; id 10",
+  "personality": "ladylike, composed, sly",
+  "source": "voice clip mentions Haurvatat's turn; portrait 12810"
+ },
+ {
+  "jp": "ハルワタート",
+  "en": "Haurvatat",
+  "nickname": "",
+  "gender": "female",
+  "position": "second sister, hunter; id 11",
+  "personality": "tomboyish, loud, hates insects",
+  "source": "portrait 12811"
+ },
+ {
+  "jp": "アムルタート",
+  "en": "Ameretat",
+  "nickname": "Amere",
+  "gender": "female",
+  "position": "youngest sister, cook; id 12",
+  "personality": "childlike, loves dishes and insects, stretches her words",
+  "source": "voice clips about \"my big sister\"; portrait 12812"
+ },
+ {
+  "jp": "リブス",
+  "en": "Ribhus",
+  "nickname": "",
+  "gender": "male",
+  "position": "head of Ilavrita and sponsor of the expedition; id 13",
+  "personality": "grave, scholarly",
+  "source": "called Uncle (D3693) and \"that old man\" (D3728)"
+ },
+ {
+  "jp": "フィーナ",
+  "en": "Fina",
+  "nickname": "",
+  "gender": "female",
+  "position": "young relative of Ribhus, calls him Uncle; training guide; id 14",
+  "personality": "curious, helpful",
+  "source": "portrait in KAO0"
+ },
+ {
+  "jp": "アーカーシャ",
+  "en": "Akasha",
+  "nickname": "",
+  "gender": "female",
+  "position": "goddess of the Tree of Life, first of the Asura, met at the end; id 15",
+  "personality": "solemn, formal",
+  "source": "goddess and mother of the six clans (D4428, D4434)"
+ },
+ {
+  "jp": "ムートラス",
+  "en": "Mutras",
+  "nickname": "",
+  "gender": "unstated",
+  "position": "hired or rival caravan leader",
+  "personality": "",
+  "source": "unit record"
+ },
+ {
+  "jp": "エントマーシャ",
+  "en": "Entomasha",
+  "nickname": "",
+  "gender": "unstated",
+  "position": "hired or rival caravan leader",
+  "personality": "",
+  "source": "unit record"
+ },
+ {
+  "jp": "グエンディロン",
+  "en": "Gwendiron",
+  "nickname": "",
+  "gender": "unstated",
+  "position": "hired or rival caravan leader",
+  "personality": "",
+  "source": "unit record"
+ },
+ {
+  "jp": "カーラ",
+  "en": "Kala",
+  "nickname": "",
+  "gender": "unstated",
+  "position": "hired or rival caravan leader",
+  "personality": "",
+  "source": "unit record"
+ },
+ {
+  "jp": "ドーラ",
+  "en": "Dora",
+  "nickname": "",
+  "gender": "unstated",
+  "position": "hired or rival caravan leader",
+  "personality": "",
+  "source": "unit record"
+ },
+ {
+  "jp": "ドルヴァ",
+  "en": "Dolva",
+  "nickname": "",
+  "gender": "unstated",
+  "position": "the guiding star and the holy sage named after it; also a craft name on goods",
+  "personality": "",
+  "source": "D1755, D2342, D2575"
+ },
+ {
+  "jp": "パルカ",
+  "en": "Parka",
+  "nickname": "",
+  "gender": "unstated",
+  "position": "poet",
+  "personality": "",
+  "source": "item text"
+ },
+ {
+  "jp": "ルル",
+  "en": "Lulu",
+  "nickname": "",
+  "gender": "female",
+  "position": "name on a gown",
+  "personality": "",
+  "source": "item text"
+ },
+ {
+  "jp": "ヒューイ",
+  "en": "Huey",
+  "nickname": "",
+  "gender": "unstated",
+  "position": "perfume name",
+  "personality": "",
+  "source": "item text"
+ }
+]

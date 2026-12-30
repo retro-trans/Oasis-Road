@@ -1,0 +1,352 @@
+[
+ {
+  "id": "E08CC8",
+  "jp": "古都イラーブリタ",
+  "en": "Ilavrita"
+ },
+ {
+  "id": "E08CDC",
+  "jp": "アルノーダ湖",
+  "en": "Lake Arnoda"
+ },
+ {
+  "id": "E08CF0",
+  "jp": "バドラーシュバ",
+  "en": "Bhadrashva"
+ },
+ {
+  "id": "E08D04",
+  "jp": "ラミヤカ分岐点",
+  "en": "Ramyaka Fork"
+ },
+ {
+  "id": "E08D18",
+  "jp": "マハーバドラ",
+  "en": "Mahabhadra"
+ },
+ {
+  "id": "E08D2C",
+  "jp": "新都キンプルシャ",
+  "en": "Kimpurusha"
+ },
+ {
+  "id": "E08D40",
+  "jp": "カイラーサ山",
+  "en": "Mount Kailasa"
+ },
+ {
+  "id": "E08D54",
+  "jp": "マーナサ砦",
+  "en": "Fort Manasa"
+ },
+ {
+  "id": "E08D68",
+  "jp": "ケートゥマーラ",
+  "en": "Ketumala"
+ },
+ {
+  "id": "E08D7C",
+  "jp": "古城アシトーダ",
+  "en": "Ashitoda Castle"
+ },
+ {
+  "id": "E08D90",
+  "jp": "シュベータ",
+  "en": "Shveta"
+ },
+ {
+  "id": "E08DA4",
+  "jp": "霊峰ヒランマヤ",
+  "en": "Mt. Hiranmaya"
+ },
+ {
+  "id": "E08DB8",
+  "jp": "ラミヤカ中継点",
+  "en": "Ramyaka Junction"
+ },
+ {
+  "id": "E08DCC",
+  "jp": "シャールマリ",
+  "en": "Shalmali"
+ },
+ {
+  "id": "E08DE0",
+  "jp": "クシャ連結点",
+  "en": "Kusha Junction"
+ },
+ {
+  "id": "E08DF4",
+  "jp": "プシュカラ",
+  "en": "Pushkara"
+ },
+ {
+  "id": "E08E08",
+  "jp": "クラウンチャ",
+  "en": "Krauncha"
+ },
+ {
+  "id": "E08E1C",
+  "jp": "シェーカ",
+  "en": "Sheka"
+ },
+ {
+  "id": "E08E30",
+  "jp": "オリーブ森",
+  "en": "Olive Forest"
+ },
+ {
+  "id": "E08E44",
+  "jp": "海岸",
+  "en": "Seashore"
+ },
+ {
+  "id": "E08E58",
+  "jp": "幻の街",
+  "en": "Phantom Town"
+ },
+ {
+  "id": "E08E6C",
+  "jp": "プラクシャ砦",
+  "en": "Fort Plaksha"
+ },
+ {
+  "id": "E08E80",
+  "jp": "地界ヴィタラ",
+  "en": "Vitala"
+ },
+ {
+  "id": "E08E94",
+  "jp": "ニタラ",
+  "en": "Nitala"
+ },
+ {
+  "id": "E08EA8",
+  "jp": "スタラ",
+  "en": "Sutala"
+ },
+ {
+  "id": "E08EBC",
+  "jp": "パーターラ",
+  "en": "Patala"
+ },
+ {
+  "id": "E08ED0",
+  "jp": "アタラ",
+  "en": "Atala"
+ },
+ {
+  "id": "E08EE4",
+  "jp": "ガバスティマット",
+  "en": "Gabhastimat"
+ },
+ {
+  "id": "E08EF8",
+  "jp": "暗い森",
+  "en": "Dark Forest"
+ },
+ {
+  "id": "E08F0C",
+  "jp": "渓谷",
+  "en": "Gorge"
+ },
+ {
+  "id": "E08F20",
+  "jp": "地を行く河",
+  "en": "Earthrun River"
+ },
+ {
+  "id": "E08F34",
+  "jp": "迷いの丘",
+  "en": "Wandering Hill"
+ },
+ {
+  "id": "E08F48",
+  "jp": "バーラタ中継点",
+  "en": "Bharata Junction"
+ },
+ {
+  "id": "E08F5C",
+  "jp": "マハータラ",
+  "en": "Mahatala"
+ },
+ {
+  "id": "E08F70",
+  "jp": "カセール",
+  "en": "Kasheru"
+ },
+ {
+  "id": "E08F84",
+  "jp": "竜の淵",
+  "en": "Dragon's Pool"
+ },
+ {
+  "id": "E08F98",
+  "jp": "ヴァルナ橋",
+  "en": "Varuna Bridge"
+ },
+ {
+  "id": "E08FAC",
+  "jp": "タームラパルナ",
+  "en": "Tamraparna"
+ },
+ {
+  "id": "E08FC0",
+  "jp": "アランヤーニ",
+  "en": "Aranyani"
+ },
+ {
+  "id": "E08FD4",
+  "jp": "霊鳥の里",
+  "en": "Bird Village"
+ },
+ {
+  "id": "E08FE8",
+  "jp": "水菓の都",
+  "en": "Fruit City"
+ },
+ {
+  "id": "E08FFC",
+  "jp": "ハリ国",
+  "en": "Land of Hari"
+ },
+ {
+  "id": "E09010",
+  "jp": "蛇竜の結界",
+  "en": "Serpent Barrier"
+ },
+ {
+  "id": "E09024",
+  "jp": "サウミヤ砦",
+  "en": "Fort Saumya"
+ },
+ {
+  "id": "E09038",
+  "jp": "ナーガの都",
+  "en": "City of Naga"
+ },
+ {
+  "id": "E0904C",
+  "jp": "クレタ鉱山",
+  "en": "Kreta Mine"
+ },
+ {
+  "id": "E09060",
+  "jp": "ガーンダルヴァ",
+  "en": "Gandharva"
+ },
+ {
+  "id": "E09074",
+  "jp": "ヴァールナ鉱山",
+  "en": "Varuna Mine"
+ },
+ {
+  "id": "E09088",
+  "jp": "深淵のガケ",
+  "en": "Abyss Cliffs"
+ },
+ {
+  "id": "E0909C",
+  "jp": "蛇竜の角",
+  "en": "Serpent's Horn"
+ },
+ {
+  "id": "E090B0",
+  "jp": "天の竜の爪",
+  "en": "Dragon's Claw"
+ },
+ {
+  "id": "E090C4",
+  "jp": "ヴリトラの背",
+  "en": "Vritra's Back"
+ },
+ {
+  "id": "E090D8",
+  "jp": "死の砂漠",
+  "en": "Desert of Death"
+ },
+ {
+  "id": "E090EC",
+  "jp": "タポー",
+  "en": "Tapo"
+ },
+ {
+  "id": "E09100",
+  "jp": "マハル",
+  "en": "Mahar"
+ },
+ {
+  "id": "E09114",
+  "jp": "サティヤ",
+  "en": "Satya"
+ },
+ {
+  "id": "E09128",
+  "jp": "ナヴァグラハ",
+  "en": "Navagraha"
+ },
+ {
+  "id": "E0913C",
+  "jp": "白ずむ街",
+  "en": "Whitening Town"
+ },
+ {
+  "id": "E09150",
+  "jp": "ウッタラカンド",
+  "en": "Uttarakhand"
+ },
+ {
+  "id": "E09164",
+  "jp": "陽炎の門",
+  "en": "Gate of Haze"
+ },
+ {
+  "id": "E09178",
+  "jp": "神の門",
+  "en": "Gate of the Gods"
+ },
+ {
+  "id": "E0918C",
+  "jp": "天の門",
+  "en": "Gate of Heaven"
+ },
+ {
+  "id": "E091A0",
+  "jp": "ブール",
+  "en": "Bhur"
+ },
+ {
+  "id": "E091B4",
+  "jp": "ブヴァル",
+  "en": "Bhuvar"
+ },
+ {
+  "id": "E091C8",
+  "jp": "スヴァル",
+  "en": "Svar"
+ },
+ {
+  "id": "E091DC",
+  "jp": "演習開始点",
+  "en": "Training Start"
+ },
+ {
+  "id": "E091F0",
+  "jp": "第一水準点",
+  "en": "Benchmark 1"
+ },
+ {
+  "id": "E09204",
+  "jp": "第二水準点",
+  "en": "Benchmark 2"
+ },
+ {
+  "id": "E09218",
+  "jp": "第三水準点",
+  "en": "Benchmark 3"
+ },
+ {
+  "id": "E0922C",
+  "jp": "第四水準点",
+  "en": "Benchmark 4"
+ }
+]
