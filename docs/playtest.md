@@ -3,7 +3,9 @@
 What was seen running. For what is translated, see [coverage.md](coverage.md).
 Emulator: headless DuckStation, fresh boot of the CUE. **No real console was used.**
 
-## 0.1.1 (sha1 c492ff88a9e471cb659f8b8426ff7253a26be08e)
+## 0.8.0 and 0.1.1 (both sha1 c492ff88a9e471cb659f8b8426ff7253a26be08e)
+
+0.8.0 is the same disc as 0.1.1 with a new version number. It was booted again and a save was loaded; the rest below was played as 0.1.1.
 
 The full record with 173 screenshots is kept locally and is not in the repository.
 

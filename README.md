@@ -14,8 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** The current version is 0.1.1, and for now you can only build it yourself, as shown under
-[Translate it](#translate-it). It covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Oasis-Road/releases/tag/v0.8.0)**, the first public version. It covers:
 
 - All dialogue: 4,820 records of story, town talk, discoveries and party remarks.
 - 1,156 strings in the program: menus, items, skills, classes, places and messages.
@@ -25,20 +24,27 @@ The parts that most need a player are listed under [Status](#status).
 
 ### Apply
 
-There is no download to apply yet. The patch that the build makes needs this input:
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
+**Refresh catalog**, select your Japanese disc image (BIN or CHD), choose **Latest** and click **Patch**. Or patch it yourself:
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation | Original (SLPS-01899) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Oasis Road (English v0.1.1).xdelta`, not published |
+| PlayStation | Original (SLPS-01899) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Oasis-Road-English-v0.8.0.xdelta` |
 
-| Japanese `.bin` | |
+Your Japanese `.bin` must match these values. The patch refuses a disc that does not match.
+
+| | |
 | --- | --- |
 | Size | 409,325,616 bytes |
 | SHA-1 | `e006754bd69d76f40ff423738c6e79abf8d5e2d7` |
 | MD5 | `674a213673541003fbcf06c5d2fa85d3` |
 | SHA-256 | `214184023f9803336ccffa958249fa251a0853e026900947cd70dc2d2e8198e2` |
 
-The finished English `.bin` for 0.1.1 has the SHA-1 `c492ff88a9e471cb659f8b8426ff7253a26be08e`.
+Use Delta Patcher, or xdelta3 on the command line:
+
+    xdelta3 -d -s "Oasis Road (Japan).bin" Oasis-Road-English-v0.8.0.xdelta "Oasis Road (English v0.8.0).bin"
+
+The result must have the SHA-1 `c492ff88a9e471cb659f8b8426ff7253a26be08e`. Put the `.cue` from the release next to it and open the `.cue`.
 
 **Start the English game from a cold boot.** Emulator save states from the Japanese disc keep the old program in memory. Memory card saves
 made with the Japanese version have not been tested.
@@ -72,13 +78,13 @@ python tools/extract_files.py            # extract the disc
 python tools/extract_text.py             # export the Japanese text
 python tools/movies.py                   # cut out the movies
 #   edit dialog.json and exe.json
-python tools/build.py 0.1.1              # build the disc in work/output
-python tools/verify.py "work/output/Oasis Road (English v0.1.1).bin"    # read the disc back and check it
-python tools/make_patch.py 0.1.1         # make the xdelta patch
+python tools/build.py 0.8.0              # build the disc in work/output
+python tools/verify.py "work/output/Oasis Road (English v0.8.0).bin"    # read the disc back and check it
+python tools/make_patch.py 0.8.0         # make the xdelta patch
 python tools/strip_jp.py                 # write your edits back to the .en.json files
 ```
 
-The build takes about a minute. Without edits it makes exactly the 0.1.1 disc above.
+The build takes about a minute. Without edits it makes exactly the 0.8.0 disc above.
 
 ## What is here
 

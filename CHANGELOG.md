@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 - 2026-12-31
+
+First public release. The disc is byte for byte the same as 0.1.1; only the version number is new.
+
 ## 0.1.1 - 2026-12-30
 
 Corrections from a playtest of the first three areas; see `docs/playtest.md`.

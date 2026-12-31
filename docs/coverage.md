@@ -1,6 +1,6 @@
 # Translation coverage
 
-Made by `python tools/verify.py <image> --report docs/coverage.md` from the finished image `Oasis Road (English v0.1.1).bin`.
+Made by `python tools/verify.py <image> --report docs/coverage.md` from the finished image `Oasis Road (English v0.8.0).bin`.
 
 | Source | Records with text | In English |
 | --- | --- | --- |
